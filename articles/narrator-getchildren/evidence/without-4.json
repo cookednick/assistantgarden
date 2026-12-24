@@ -1,0 +1,126 @@
+{
+ "windows": 26300,
+ "cases": {
+  "wrong-thread": "..\\\\repro\\\\bin\\\\field-breakable.exe any-thread asks-thread",
+  "any-thread": "..\\\\repro\\\\bin\\\\field-breakable.exe any-thread"
+ },
+ "keys": [
+  "left",
+  "left",
+  "ctrl+left"
+ ],
+ "runs": {
+  "wrong-thread": [
+   [
+    [
+     "(opened)",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ]
+  ],
+  "any-thread": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ]
+ }
+}

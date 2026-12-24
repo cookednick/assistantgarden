@@ -1,0 +1,42 @@
+{
+ "windows": 26300,
+ "cases": {
+  "good": "..\\repro\\bin\\field.exe"
+ },
+ "keys": [
+  "home",
+  "ctrl+a"
+ ],
+ "runs": {
+  "good": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "ctrl+a",
+     "a big old cat selected"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "ctrl+a",
+     "a big old cat selected"
+    ]
+   ]
+  ]
+ }
+}

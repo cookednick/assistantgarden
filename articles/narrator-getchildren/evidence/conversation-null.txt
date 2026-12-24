@@ -1,0 +1,2136 @@
+31 -- event 20005
+78 field.GetSelection() = [11,11]
+78 [11,11].GetText(256) = ""
+78 [11,11].CompareEndpoints(Start, [0,11], Start) = 11
+78 [11,11].CompareEndpoints(End, [0,11], End) = 0
+78 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+78 [11,11].Clone()
+78 [11,11].Clone()
+78 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+78 [11,11].Clone()
+78 [11,..].ExpandToEnclosingUnit(Line) -> [0,11]
+78 [0,11].CompareEndpoints(Start, [11,11], End) = -11
+78 [11,11].CompareEndpoints(End, [0,11], End) = 0
+78 [0,11].GetText(256) = "big old cat"
+78 [11,11].Clone()
+78 [11,11].Clone()
+78 [11,..].ExpandToEnclosingUnit(Character) -> [11,11]
+78 [11,11].CompareEndpoints(Start, [11,11], Start) = 0
+78 [11,11].CompareEndpoints(End, [11,11], End) = 0
+78 [11,11].Move(Character, -1)
+78 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+78 [10,11].GetText(4) = "t"
+78 [10,11].Move(Character, 1)
+78 [10,11].Clone()
+78 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+78 [11,11].CompareEndpoints(Start, [0,11], Start) = 11
+78 [11,11].CompareEndpoints(End, [0,11], End) = 0
+78 [11,11].Clone()
+78 [11,11].Clone()
+78 [11,..].ExpandToEnclosingUnit(Word) -> [8,11]
+78 [8,11].CompareEndpoints(Start, [11,11], Start) = -3
+78 [8,11].CompareEndpoints(Start, [8,11], End) = -3
+78 [8,11].GetText(256) = "cat"
+78 [8,11].Move(Word, 1)
+78 [11,11].Clone()
+94 [11,11].Compare([11,11]) = 1
+94 field.GetCaretRange() = [11,11]
+94 [0,11].MoveEndpointByRange(End, [0,11], Start)
+94 [0,0].GetAttributeValue(40015)
+94 [0,11].MoveEndpointByUnit(Start, Line, 1) = 1
+94 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+94 [0,11].GetText(256) = "big old cat"
+94 [0,11].MoveEndpointByRange(End, [0,11], Start)
+94 [0,0].GetAttributeValue(40015)
+94 [0,11].Clone()
+94 [0,11].MoveEndpointByRange(End, [0,11], Start)
+94 [0,0].MoveEndpointByRange(Start, [0,0], End)
+94 [0,0].Clone()
+94 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+94 [0,11].CompareEndpoints(End, [0,11], End) = 0
+94 [0,11].GetAttributeValue(40013)
+94 [0,11].GetAttributeValue(40043)
+94 [0,0].Clone()
+94 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+94 [0,11].GetText(-1) = "big old cat"
+94 [0,11].GetAttributeValue(40031)
+94 [0,11].MoveEndpointByUnit(End, Word, -1) = -1
+94 [0,8].MoveEndpointByUnit(End, Word, 1) = 1
+94 [0,11].GetAttributeValue(40033)
+94 [0,11].GetAttributeValue(40034)
+94 [0,11].GetAttributeValue(40002)
+94 [0,11].GetAttributeValue(40005)
+94 [0,11].GetAttributeValue(40006)
+94 [0,11].GetAttributeValue(40007)
+94 [0,11].GetAttributeValue(40014)
+94 [0,11].GetAttributeValue(40030)
+94 [0,11].GetAttributeValue(40008)
+94 [0,11].GetAttributeValue(40001)
+94 [0,11].GetAttributeValue(40026)
+94 [0,11].GetAttributeValue(40017)
+94 [0,11].GetAttributeValue(40016)
+94 [0,11].GetAttributeValue(40022)
+94 [0,11].GetAttributeValue(40031)
+94 [0,11].GetAttributeValue(40004)
+94 [0,11].GetAttributeValue(40043)
+94 [0,11].GetAttributeValue(40015)
+94 [0,11].GetAttributeValue(40013)
+94 [0,11].Clone()
+94 [0,11].GetChildren() = NULL
+94 [0,11].Clone()
+94 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+94 [0,11].Clone()
+94 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+94 [0,0].MoveEndpointByRange(Start, [0,11], Start)
+94 [0,0].MoveEndpointByRange(End, [0,11], End)
+94 [0,11].GetAttributeValue(40033)
+94 [0,11].GetAttributeValue(40034)
+94 [0,11].GetAttributeValue(40002)
+94 [0,11].GetAttributeValue(40005)
+94 [0,11].GetAttributeValue(40006)
+94 [0,11].GetAttributeValue(40007)
+94 [0,11].GetAttributeValue(40014)
+94 [0,11].GetAttributeValue(40030)
+94 [0,11].GetAttributeValue(40008)
+94 [0,11].GetAttributeValue(40001)
+94 [0,11].GetAttributeValue(40026)
+94 [0,11].GetAttributeValue(40017)
+94 [0,11].GetAttributeValue(40016)
+94 [0,11].GetAttributeValue(40022)
+94 [0,11].GetAttributeValue(40031)
+94 [0,11].GetAttributeValue(40004)
+94 [0,11].GetAttributeValue(40043)
+94 [0,11].GetText(-1) = "big old cat"
+94 [0,11].GetText(1024) = "big old cat"
+109 [11,11].GetBoundingRectangles()
+109 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+109 [11,11].Clone()
+109 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+109 [11,11].Clone()
+109 [11,..].ExpandToEnclosingUnit(Line) -> [0,11]
+109 [0,11].CompareEndpoints(Start, [11,11], End) = -11
+109 [11,11].CompareEndpoints(End, [0,11], End) = 0
+109 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+109 [10,11].GetBoundingRectangles()
+109 field.GetSelection() = [11,11]
+109 [11,11].Clone()
+109 [11,11].CompareEndpoints(End, [11,11], Start) = 0
+109 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+109 [11,11].Clone()
+109 [11,11].GetAttributeValue(40038)
+109 [11,..].ExpandToEnclosingUnit(Line) -> [0,11]
+109 [0,11].Clone()
+109 [0,11].MoveEndpointByRange(End, [0,11], Start)
+109 [0,11].Clone()
+109 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+109 [0,11].CompareEndpoints(End, [0,11], End) = 0
+109 [0,11].Clone()
+109 [0,11].MoveEndpointByRange(End, [0,11], Start)
+109 [0,0].MoveEndpointByRange(Start, [0,0], End)
+109 [0,0].Clone()
+109 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+109 [0,11].CompareEndpoints(End, [0,11], End) = 0
+109 [0,11].GetAttributeValue(40013)
+109 [0,11].GetAttributeValue(40043)
+109 [0,0].Clone()
+109 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+109 [0,4].CompareEndpoints(End, [0,11], End) = -7
+109 [0,4].Clone()
+109 [0,4].GetText(-1) = "big "
+109 [0,4].GetAttributeValue(40033)
+109 [0,4].GetAttributeValue(40034)
+109 [0,4].GetAttributeValue(40002)
+109 [0,4].GetAttributeValue(40005)
+109 [0,4].GetAttributeValue(40006)
+109 [0,4].GetAttributeValue(40007)
+109 [0,4].GetAttributeValue(40014)
+109 [0,4].GetAttributeValue(40030)
+109 [0,4].GetAttributeValue(40008)
+109 [0,4].GetAttributeValue(40001)
+109 [0,4].GetAttributeValue(40026)
+109 [0,4].GetAttributeValue(40017)
+109 [0,4].GetAttributeValue(40016)
+109 [0,4].GetAttributeValue(40022)
+109 [0,4].GetAttributeValue(40031)
+109 [0,4].GetAttributeValue(40004)
+109 [0,4].GetAttributeValue(40043)
+109 [0,4].GetAttributeValue(40015)
+109 [0,4].GetAttributeValue(40013)
+109 [0,4].GetText(-1) = "big "
+109 [0,4].Clone()
+109 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+109 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+109 [0,11].Clone()
+109 [0,11].GetChildren() = NULL
+109 [0,11].Clone()
+109 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+109 [0,4].Clone()
+109 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+109 [0,4].MoveEndpointByRange(Start, [0,4], End)
+109 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+109 [4,8].CompareEndpoints(End, [0,11], End) = -3
+109 [4,8].Clone()
+109 [4,8].GetText(-1) = "old "
+109 [4,8].MoveEndpointByRange(Start, [4,8], End)
+109 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+109 [8,11].CompareEndpoints(End, [0,11], End) = 0
+109 [8,11].Clone()
+109 [8,11].GetText(-1) = "cat"
+109 [0,11].GetText(-1) = "big old cat"
+109 [0,11].Clone()
+109 [11,11].Clone()
+109 [11,11].GetAttributeValue(40015)
+109 [0,4].Clone()
+109 [0,4].GetAttributeValue(40033)
+109 [0,4].GetAttributeValue(40034)
+109 [0,4].GetAttributeValue(40002)
+109 [0,4].GetAttributeValue(40005)
+109 [0,4].GetAttributeValue(40006)
+109 [0,4].GetAttributeValue(40007)
+109 [0,4].GetAttributeValue(40014)
+109 [0,4].GetAttributeValue(40030)
+109 [0,4].GetAttributeValue(40008)
+109 [0,4].GetAttributeValue(40001)
+109 [0,4].GetAttributeValue(40026)
+109 [0,4].GetAttributeValue(40017)
+109 [0,4].GetAttributeValue(40016)
+109 [0,4].GetAttributeValue(40022)
+109 [0,4].GetAttributeValue(40031)
+109 [0,4].GetAttributeValue(40004)
+109 [0,4].GetAttributeValue(40043)
+109 [0,4].CompareEndpoints(Start, [11,11], Start) = -11
+109 [0,4].CompareEndpoints(End, [11,11], Start) = -7
+109 [4,8].Clone()
+109 [4,8].CompareEndpoints(Start, [11,11], Start) = -7
+109 [4,8].CompareEndpoints(End, [11,11], Start) = -3
+109 [8,11].Clone()
+109 [8,11].CompareEndpoints(Start, [11,11], Start) = -3
+109 [8,11].CompareEndpoints(End, [11,11], Start) = 0
+109 [11,11].GetAttributeValue(40038)
+109 [8,11].Clone()
+109 [8,11].CompareEndpoints(End, [11,11], Start) = 0
+109 [0,0].Clone()
+109 [0,0].GetAttributeValue(40038)
+109 [0,0].MoveEndpointByRange(End, [0,0], Start)
+109 [0,0].MoveEndpointByUnit(End, Line, 1) = 1
+109 [0,11].Compare([0,11]) = 1
+109 [11,11].GetBoundingRectangles()
+109 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+109 [11,11].Clone()
+109 [11,11].CompareEndpoints(Start, [11,11], End) = 0
+109 [11,11].Clone()
+109 [11,..].ExpandToEnclosingUnit(Line) -> [0,11]
+109 [0,11].CompareEndpoints(Start, [11,11], End) = -11
+109 [11,11].CompareEndpoints(End, [0,11], End) = 0
+109 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+109 [10,11].GetBoundingRectangles()
+141 [0,11].GetText(256) = "big old cat"
+141 [11,11].GetText(-1) = ""
+3000 -- event 20014
+3000 [0,11].GetText(256) = "big old cat"
+3000 [11,11].Clone()
+3000 field.GetSelection() = [10,10]
+3000 [10,10].GetText(10) = ""
+3000 field.GetSelection() = [10,10]
+3000 field.GetSelection() = [10,10]
+3000 [10,10].Clone()
+3000 [10,10].Clone()
+3000 [10,10].Clone()
+3000 [10,10].GetAttributeValue(40038)
+3000 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3000 [0,11].Clone()
+3000 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+3000 [0,11].CompareEndpoints(End, [0,11], End) = 0
+3000 [0,11].Clone()
+3000 [0,11].MoveEndpointByRange(End, [0,11], Start)
+3000 [0,0].MoveEndpointByRange(Start, [0,0], End)
+3000 [0,0].Clone()
+3000 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+3000 [0,11].CompareEndpoints(End, [0,11], End) = 0
+3000 [0,11].GetAttributeValue(40013)
+3000 [0,11].GetAttributeValue(40043)
+3016 [0,0].Clone()
+3016 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+3016 [0,4].CompareEndpoints(End, [0,11], End) = -7
+3016 [0,4].Clone()
+3016 [0,4].GetText(-1) = "big "
+3016 [0,4].GetAttributeValue(40033)
+3016 [0,4].GetAttributeValue(40034)
+3016 [0,4].GetAttributeValue(40002)
+3016 [0,4].GetAttributeValue(40005)
+3016 [0,4].GetAttributeValue(40006)
+3016 [0,4].GetAttributeValue(40007)
+3016 [0,4].GetAttributeValue(40014)
+3016 [0,4].GetAttributeValue(40030)
+3016 [0,4].GetAttributeValue(40008)
+3016 [0,4].GetAttributeValue(40001)
+3016 [0,4].GetAttributeValue(40026)
+3016 [0,4].GetAttributeValue(40017)
+3016 [0,4].GetAttributeValue(40016)
+3016 [0,4].GetAttributeValue(40022)
+3016 [0,4].GetAttributeValue(40031)
+3016 [0,4].GetAttributeValue(40004)
+3016 [0,4].GetAttributeValue(40043)
+3016 [0,4].GetAttributeValue(40015)
+3016 [0,4].GetAttributeValue(40013)
+3016 [0,4].GetText(-1) = "big "
+3016 [0,4].Clone()
+3016 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+3016 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+3016 [0,11].Clone()
+3016 [0,11].GetChildren() = NULL
+3016 [0,11].Clone()
+3016 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+3016 [0,4].Clone()
+3016 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+3016 [0,4].MoveEndpointByRange(Start, [0,4], End)
+3016 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+3016 [4,8].CompareEndpoints(End, [0,11], End) = -3
+3016 [4,8].Clone()
+3016 [4,8].GetText(-1) = "old "
+3016 [4,8].MoveEndpointByRange(Start, [4,8], End)
+3016 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+3016 [8,11].CompareEndpoints(End, [0,11], End) = 0
+3016 [8,11].Clone()
+3016 [8,11].GetText(-1) = "cat"
+3016 [0,11].GetText(-1) = "big old cat"
+3016 [0,11].Compare([0,11]) = 1
+3016 [10,10].Compare([11,11]) = 0
+3016 [10,10].Clone()
+3016 [10,10].GetAttributeValue(40015)
+3016 [0,4].Clone()
+3016 [0,4].GetAttributeValue(40033)
+3016 [0,4].GetAttributeValue(40034)
+3016 [0,4].GetAttributeValue(40002)
+3016 [0,4].GetAttributeValue(40005)
+3016 [0,4].GetAttributeValue(40006)
+3016 [0,4].GetAttributeValue(40007)
+3016 [0,4].GetAttributeValue(40014)
+3016 [0,4].GetAttributeValue(40030)
+3016 [0,4].GetAttributeValue(40008)
+3016 [0,4].GetAttributeValue(40001)
+3016 [0,4].GetAttributeValue(40026)
+3016 [0,4].GetAttributeValue(40017)
+3016 [0,4].GetAttributeValue(40016)
+3016 [0,4].GetAttributeValue(40022)
+3016 [0,4].GetAttributeValue(40031)
+3016 [0,4].GetAttributeValue(40004)
+3016 [0,4].GetAttributeValue(40043)
+3016 [0,4].CompareEndpoints(Start, [10,10], Start) = -10
+3016 [0,4].CompareEndpoints(End, [10,10], Start) = -6
+3016 [4,8].Clone()
+3016 [4,8].CompareEndpoints(Start, [10,10], Start) = -6
+3016 [4,8].CompareEndpoints(End, [10,10], Start) = -2
+3016 [8,11].Clone()
+3016 [8,11].CompareEndpoints(Start, [10,10], Start) = -2
+3016 [8,11].CompareEndpoints(End, [10,10], Start) = 1
+3016 [10,10].Clone()
+3016 [8,11].Clone()
+3016 [8,11].GetText(-1) = "cat"
+3016 [8,11].MoveEndpointByRange(End, [10,10], Start)
+3016 [8,10].GetText(-1) = "ca"
+3016 [0,0].Clone()
+3016 [0,0].GetAttributeValue(40038)
+3016 [0,0].MoveEndpointByRange(End, [0,0], Start)
+3016 [0,0].MoveEndpointByUnit(End, Line, 1) = 1
+3016 [0,11].Compare([0,11]) = 1
+3016 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3016 [10,10].Clone()
+3016 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3016 [11,11].Clone()
+3016 [11,..].ExpandToEnclosingUnit(Document) -> [0,11]
+3016 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+3016 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3016 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3016 [10,10].Clone()
+3016 [10,10].GetAttributeValue(40038)
+3016 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3016 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3016 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3016 [10,10].CompareEndpoints(Start, [11,11], Start) = -1
+3016 [10,10].CompareEndpoints(End, [11,11], End) = -1
+3016 [11,11].Clone()
+3016 [11,11].GetAttributeValue(40038)
+3016 [11,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3016 [0,11].Compare([0,11]) = 1
+3016 [10,10].Clone()
+3016 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3016 [11,11].Clone()
+3016 [11,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3016 [8,11].Compare([8,11]) = 1
+3016 [10,10].MoveEndpointByUnit(End, Character, 1) = 1
+3016 field.GetSelection() = [10,10]
+3016 [10,11].Clone()
+3016 [10,11].CompareEndpoints(Start, [10,11], End) = -1
+3016 [10,11].Clone()
+3016 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3016 [10,11].GetAttributeValue(40013)
+3016 [10,11].GetText(4) = "t"
+3016 [11,11].GetText(-1) = ""
+3016 [11,11].Clone()
+3016 [10,11].GetText(-1) = "t"
+3016 [10,11].Clone()
+3016 [10,11].Clone()
+3016 [10,11].MoveEndpointByRange(End, [10,11], Start)
+3016 [10,10].MoveEndpointByUnit(End, Character, 10) = 1
+3016 [10,11].CompareEndpoints(End, [10,11], End) = 0
+3016 [10,11].GetText(-1) = "t"
+3016 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3016 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3016 [10,11].GetText(-1) = "t"
+3016 [10,11].Clone()
+3016 [10,11].Clone()
+3016 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3016 [11,11].MoveEndpointByUnit(Start, Character, -10) = -10
+3016 [1,11].CompareEndpoints(Start, [10,11], Start) = -9
+3016 [1,11].MoveEndpointByRange(Start, [10,11], Start)
+3016 [10,11].GetText(-1) = "t"
+3016 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3016 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3016 [10,11].GetText(-1) = "t"
+3016 [11,11].GetAttributeValue(40033)
+3016 [11,11].GetAttributeValue(40034)
+3016 [11,11].GetAttributeValue(40002)
+3016 [11,11].GetAttributeValue(40005)
+3016 [11,11].GetAttributeValue(40006)
+3016 [11,11].GetAttributeValue(40007)
+3016 [11,11].GetAttributeValue(40014)
+3016 [11,11].GetAttributeValue(40030)
+3016 [11,11].GetAttributeValue(40008)
+3016 [11,11].GetAttributeValue(40001)
+3016 [11,11].GetAttributeValue(40026)
+3016 [11,11].GetAttributeValue(40017)
+3016 [11,11].GetAttributeValue(40016)
+3016 [11,11].GetAttributeValue(40022)
+3016 [11,11].GetAttributeValue(40031)
+3016 [11,11].GetAttributeValue(40004)
+3016 [11,11].GetAttributeValue(40043)
+3016 [11,11].GetAttributeValue(40015)
+3016 [11,11].GetAttributeValue(40013)
+3016 [10,11].GetAttributeValue(40033)
+3016 [10,11].GetAttributeValue(40034)
+3016 [10,11].GetAttributeValue(40002)
+3016 [10,11].GetAttributeValue(40005)
+3016 [10,11].GetAttributeValue(40006)
+3016 [10,11].GetAttributeValue(40007)
+3016 [10,11].GetAttributeValue(40014)
+3016 [10,11].GetAttributeValue(40030)
+3016 [10,11].GetAttributeValue(40008)
+3016 [10,11].GetAttributeValue(40001)
+3016 [10,11].GetAttributeValue(40026)
+3016 [10,11].GetAttributeValue(40017)
+3016 [10,11].GetAttributeValue(40016)
+3016 [10,11].GetAttributeValue(40022)
+3016 [10,11].GetAttributeValue(40031)
+3016 [10,11].GetAttributeValue(40004)
+3016 [10,11].GetAttributeValue(40043)
+3016 [10,11].GetAttributeValue(40015)
+3016 [10,11].GetAttributeValue(40013)
+3016 [10,11].Clone()
+3016 [10,..].ExpandToEnclosingUnit(Format) -> [0,11]
+3016 [10,11].GetAttributeValue(40031)
+3016 [10,11].GetAttributeValue(40033)
+3016 [10,11].GetAttributeValue(40034)
+3016 [10,11].GetAttributeValue(40002)
+3016 [10,11].GetAttributeValue(40005)
+3016 [10,11].GetAttributeValue(40006)
+3016 [10,11].GetAttributeValue(40007)
+3016 [10,11].GetAttributeValue(40014)
+3016 [10,11].GetAttributeValue(40030)
+3016 [10,11].GetAttributeValue(40008)
+3016 [10,11].GetAttributeValue(40001)
+3016 [10,11].GetAttributeValue(40026)
+3016 [10,11].GetAttributeValue(40017)
+3016 [10,11].GetAttributeValue(40016)
+3016 [10,11].GetAttributeValue(40022)
+3016 [10,11].GetAttributeValue(40031)
+3016 [10,11].GetAttributeValue(40004)
+3016 [10,11].GetAttributeValue(40043)
+3016 [11,11].GetAttributeValue(40033)
+3016 [11,11].GetAttributeValue(40034)
+3016 [11,11].GetAttributeValue(40002)
+3016 [11,11].GetAttributeValue(40005)
+3016 [11,11].GetAttributeValue(40006)
+3016 [11,11].GetAttributeValue(40007)
+3016 [11,11].GetAttributeValue(40014)
+3016 [11,11].GetAttributeValue(40030)
+3016 [11,11].GetAttributeValue(40008)
+3016 [11,11].GetAttributeValue(40001)
+3016 [11,11].GetAttributeValue(40026)
+3016 [11,11].GetAttributeValue(40017)
+3016 [11,11].GetAttributeValue(40016)
+3016 [11,11].GetAttributeValue(40022)
+3016 [11,11].GetAttributeValue(40031)
+3016 [11,11].GetAttributeValue(40004)
+3016 [11,11].GetAttributeValue(40043)
+3016 [11,11].Clone()
+3016 [11,..].ExpandToEnclosingUnit(Page) -> [0,11]
+3031 [11,11].GetText(-1) = ""
+3031 [11,11].GetAttributeValue(40013)
+3031 [11,11].GetAttributeValue(40013)
+3031 [11,11].GetAttributeValue(40034)
+3031 [11,11].GetAttributeValue(40033)
+3031 [11,11].GetAttributeValue(40034)
+3031 [11,11].GetAttributeValue(40002)
+3031 [11,11].GetAttributeValue(40005)
+3031 [11,11].GetAttributeValue(40006)
+3031 [11,11].GetAttributeValue(40007)
+3031 [11,11].GetAttributeValue(40014)
+3031 [11,11].GetAttributeValue(40030)
+3031 [11,11].GetAttributeValue(40008)
+3031 [11,11].GetAttributeValue(40001)
+3031 [11,11].GetAttributeValue(40026)
+3031 [11,11].GetAttributeValue(40017)
+3031 [11,11].GetAttributeValue(40016)
+3031 [11,11].GetAttributeValue(40022)
+3031 [11,11].GetAttributeValue(40031)
+3031 [11,11].GetAttributeValue(40004)
+3031 [11,11].GetAttributeValue(40043)
+3031 [11,11].GetAttributeValue(40015)
+3031 [11,11].GetAttributeValue(40013)
+3031 [11,11].Clone()
+3031 [11,11].Clone()
+3031 field.GetSelection() = [10,10]
+3031 [10,10].GetText(256) = ""
+3031 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3031 [10,10].Clone()
+3031 [10,10].Clone()
+3031 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3031 [10,10].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3031 [0,11].CompareEndpoints(Start, [10,10], End) = -10
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3031 [0,11].GetText(256) = "big old cat"
+3031 [11,11].GetChildren() = NULL
+3031 [10,11].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Page) -> [0,11]
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40033)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40002)
+3031 [10,11].GetAttributeValue(40005)
+3031 [10,11].GetAttributeValue(40006)
+3031 [10,11].GetAttributeValue(40007)
+3031 [10,11].GetAttributeValue(40014)
+3031 [10,11].GetAttributeValue(40030)
+3031 [10,11].GetAttributeValue(40008)
+3031 [10,11].GetAttributeValue(40001)
+3031 [10,11].GetAttributeValue(40026)
+3031 [10,11].GetAttributeValue(40017)
+3031 [10,11].GetAttributeValue(40016)
+3031 [10,11].GetAttributeValue(40022)
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40004)
+3031 [10,11].GetAttributeValue(40043)
+3031 [10,11].GetAttributeValue(40015)
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].Clone()
+3031 [10,11].Clone()
+3031 field.GetSelection() = [10,10]
+3031 [10,10].GetText(256) = ""
+3031 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3031 [10,10].Clone()
+3031 [10,10].Clone()
+3031 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3031 [10,10].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3031 [0,11].CompareEndpoints(Start, [10,10], End) = -10
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3031 [0,11].GetText(256) = "big old cat"
+3031 [10,11].GetChildren() = NULL
+3031 [10,11].Clone()
+3031 field.GetSelection() = [10,10]
+3031 [10,10].GetText(10) = ""
+3031 field.GetSelection() = [10,10]
+3031 [0,11].Compare([0,11]) = 1
+3031 field.GetSelection() = [10,10]
+3031 [10,10].Clone()
+3031 [10,10].Clone()
+3031 [10,10].Clone()
+3031 [10,10].GetAttributeValue(40038)
+3031 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3031 [0,11].Clone()
+3031 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+3031 [0,11].CompareEndpoints(End, [0,11], End) = 0
+3031 [0,11].Clone()
+3031 [0,11].MoveEndpointByRange(End, [0,11], Start)
+3031 [0,0].MoveEndpointByRange(Start, [0,0], End)
+3031 [0,0].Clone()
+3031 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+3031 [0,11].CompareEndpoints(End, [0,11], End) = 0
+3031 [0,11].GetAttributeValue(40013)
+3031 [0,11].GetAttributeValue(40043)
+3031 [0,0].Clone()
+3031 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+3031 [0,4].CompareEndpoints(End, [0,11], End) = -7
+3031 [0,4].Clone()
+3031 [0,4].GetText(-1) = "big "
+3031 [0,4].GetAttributeValue(40033)
+3031 [0,4].GetAttributeValue(40034)
+3031 [0,4].GetAttributeValue(40002)
+3031 [0,4].GetAttributeValue(40005)
+3031 [0,4].GetAttributeValue(40006)
+3031 [0,4].GetAttributeValue(40007)
+3031 [0,4].GetAttributeValue(40014)
+3031 [0,4].GetAttributeValue(40030)
+3031 [0,4].GetAttributeValue(40008)
+3031 [0,4].GetAttributeValue(40001)
+3031 [0,4].GetAttributeValue(40026)
+3031 [0,4].GetAttributeValue(40017)
+3031 [0,4].GetAttributeValue(40016)
+3031 [0,4].GetAttributeValue(40022)
+3031 [0,4].GetAttributeValue(40031)
+3031 [0,4].GetAttributeValue(40004)
+3031 [0,4].GetAttributeValue(40043)
+3031 [0,4].GetAttributeValue(40015)
+3031 [0,4].GetAttributeValue(40013)
+3031 [0,4].GetText(-1) = "big "
+3031 [0,4].Clone()
+3031 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+3031 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+3031 [0,11].Clone()
+3031 [0,11].GetChildren() = NULL
+3031 [0,11].Clone()
+3031 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+3031 [0,4].Clone()
+3031 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+3031 [0,4].MoveEndpointByRange(Start, [0,4], End)
+3031 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+3031 [4,8].CompareEndpoints(End, [0,11], End) = -3
+3031 [4,8].Clone()
+3031 [4,8].GetText(-1) = "old "
+3031 [4,8].MoveEndpointByRange(Start, [4,8], End)
+3031 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+3031 [8,11].CompareEndpoints(End, [0,11], End) = 0
+3031 [8,11].Clone()
+3031 [8,11].GetText(-1) = "cat"
+3031 [0,11].GetText(-1) = "big old cat"
+3031 [0,11].Compare([0,11]) = 1
+3031 [10,10].Compare([10,10]) = 1
+3031 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3031 [10,10].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3031 [10,11].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Document) -> [0,11]
+3031 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3031 [10,10].Clone()
+3031 [10,10].GetAttributeValue(40038)
+3031 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3031 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3031 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3031 [10,10].CompareEndpoints(Start, [10,11], Start) = 0
+3031 [10,10].CompareEndpoints(End, [10,11], End) = -1
+3031 [10,11].Clone()
+3031 [10,11].GetAttributeValue(40038)
+3031 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3031 [0,11].Compare([0,11]) = 1
+3031 [10,10].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3031 [10,11].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+3031 [8,11].Compare([8,11]) = 1
+3031 [10,10].MoveEndpointByUnit(End, Character, 1) = 1
+3031 field.GetSelection() = [10,10]
+3031 [10,11].Clone()
+3031 [10,11].CompareEndpoints(Start, [10,11], End) = -1
+3031 [10,11].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].GetText(4) = "t"
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].Clone()
+3031 [10,11].Clone()
+3031 [10,11].MoveEndpointByRange(End, [10,11], Start)
+3031 [10,10].MoveEndpointByUnit(End, Character, 10) = 1
+3031 [10,11].CompareEndpoints(End, [10,11], End) = 0
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].Clone()
+3031 [10,11].Clone()
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -10) = -10
+3031 [1,11].CompareEndpoints(Start, [10,11], Start) = -9
+3031 [1,11].MoveEndpointByRange(Start, [10,11], Start)
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].Clone()
+3031 [10,11].Clone()
+3031 [10,11].MoveEndpointByRange(End, [10,11], Start)
+3031 [10,10].MoveEndpointByUnit(End, Character, 10) = 1
+3031 [10,11].CompareEndpoints(End, [10,11], End) = 0
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].Clone()
+3031 [10,11].Clone()
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -10) = -10
+3031 [1,11].CompareEndpoints(Start, [10,11], Start) = -9
+3031 [1,11].MoveEndpointByRange(Start, [10,11], Start)
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].MoveEndpointByRange(Start, [10,11], End)
+3031 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+3031 [10,11].GetText(-1) = "t"
+3031 [10,11].GetAttributeValue(40033)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40002)
+3031 [10,11].GetAttributeValue(40005)
+3031 [10,11].GetAttributeValue(40006)
+3031 [10,11].GetAttributeValue(40007)
+3031 [10,11].GetAttributeValue(40014)
+3031 [10,11].GetAttributeValue(40030)
+3031 [10,11].GetAttributeValue(40008)
+3031 [10,11].GetAttributeValue(40001)
+3031 [10,11].GetAttributeValue(40026)
+3031 [10,11].GetAttributeValue(40017)
+3031 [10,11].GetAttributeValue(40016)
+3031 [10,11].GetAttributeValue(40022)
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40004)
+3031 [10,11].GetAttributeValue(40043)
+3031 [10,11].GetAttributeValue(40015)
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].GetAttributeValue(40033)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40002)
+3031 [10,11].GetAttributeValue(40005)
+3031 [10,11].GetAttributeValue(40006)
+3031 [10,11].GetAttributeValue(40007)
+3031 [10,11].GetAttributeValue(40014)
+3031 [10,11].GetAttributeValue(40030)
+3031 [10,11].GetAttributeValue(40008)
+3031 [10,11].GetAttributeValue(40001)
+3031 [10,11].GetAttributeValue(40026)
+3031 [10,11].GetAttributeValue(40017)
+3031 [10,11].GetAttributeValue(40016)
+3031 [10,11].GetAttributeValue(40022)
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40004)
+3031 [10,11].GetAttributeValue(40043)
+3031 [10,11].GetAttributeValue(40015)
+3031 [10,11].GetAttributeValue(40013)
+3031 [10,11].Clone()
+3031 [10,..].ExpandToEnclosingUnit(Format) -> [0,11]
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40033)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40002)
+3031 [10,11].GetAttributeValue(40005)
+3031 [10,11].GetAttributeValue(40006)
+3031 [10,11].GetAttributeValue(40007)
+3031 [10,11].GetAttributeValue(40014)
+3031 [10,11].GetAttributeValue(40030)
+3031 [10,11].GetAttributeValue(40008)
+3031 [10,11].GetAttributeValue(40001)
+3031 [10,11].GetAttributeValue(40026)
+3031 [10,11].GetAttributeValue(40017)
+3031 [10,11].GetAttributeValue(40016)
+3031 [10,11].GetAttributeValue(40022)
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40004)
+3031 [10,11].GetAttributeValue(40043)
+3031 [10,11].GetAttributeValue(40033)
+3031 [10,11].GetAttributeValue(40034)
+3031 [10,11].GetAttributeValue(40002)
+3031 [10,11].GetAttributeValue(40005)
+3031 [10,11].GetAttributeValue(40006)
+3031 [10,11].GetAttributeValue(40007)
+3031 [10,11].GetAttributeValue(40014)
+3031 [10,11].GetAttributeValue(40030)
+3031 [10,11].GetAttributeValue(40008)
+3031 [10,11].GetAttributeValue(40001)
+3031 [10,11].GetAttributeValue(40026)
+3031 [10,11].GetAttributeValue(40017)
+3031 [10,11].GetAttributeValue(40016)
+3031 [10,11].GetAttributeValue(40022)
+3031 [10,11].GetAttributeValue(40031)
+3031 [10,11].GetAttributeValue(40004)
+3031 [10,11].GetAttributeValue(40043)
+3047 [10,11].Clone()
+3047 [10,..].ExpandToEnclosingUnit(Page) -> [0,11]
+3047 [10,11].GetText(-1) = "t"
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].GetAttributeValue(40034)
+3047 [10,11].GetAttributeValue(40033)
+3047 [10,11].GetAttributeValue(40034)
+3047 [10,11].GetAttributeValue(40002)
+3047 [10,11].GetAttributeValue(40005)
+3047 [10,11].GetAttributeValue(40006)
+3047 [10,11].GetAttributeValue(40007)
+3047 [10,11].GetAttributeValue(40014)
+3047 [10,11].GetAttributeValue(40030)
+3047 [10,11].GetAttributeValue(40008)
+3047 [10,11].GetAttributeValue(40001)
+3047 [10,11].GetAttributeValue(40026)
+3047 [10,11].GetAttributeValue(40017)
+3047 [10,11].GetAttributeValue(40016)
+3047 [10,11].GetAttributeValue(40022)
+3047 [10,11].GetAttributeValue(40031)
+3047 [10,11].GetAttributeValue(40004)
+3047 [10,11].GetAttributeValue(40043)
+3047 [10,11].GetAttributeValue(40015)
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].Clone()
+3047 [10,11].Clone()
+3047 field.GetSelection() = [10,10]
+3047 [10,10].GetText(256) = ""
+3047 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3047 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3047 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3047 [10,10].Clone()
+3047 [10,10].Clone()
+3047 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3047 [10,10].Clone()
+3047 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3047 [0,11].CompareEndpoints(Start, [10,10], End) = -10
+3047 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3047 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3047 [0,11].GetText(256) = "big old cat"
+3047 [10,11].GetChildren() = NULL
+3047 [10,11].Clone()
+3047 [10,..].ExpandToEnclosingUnit(Page) -> [0,11]
+3047 [10,11].GetText(-1) = "t"
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].GetAttributeValue(40034)
+3047 [10,11].GetAttributeValue(40033)
+3047 [10,11].GetAttributeValue(40034)
+3047 [10,11].GetAttributeValue(40002)
+3047 [10,11].GetAttributeValue(40005)
+3047 [10,11].GetAttributeValue(40006)
+3047 [10,11].GetAttributeValue(40007)
+3047 [10,11].GetAttributeValue(40014)
+3047 [10,11].GetAttributeValue(40030)
+3047 [10,11].GetAttributeValue(40008)
+3047 [10,11].GetAttributeValue(40001)
+3047 [10,11].GetAttributeValue(40026)
+3047 [10,11].GetAttributeValue(40017)
+3047 [10,11].GetAttributeValue(40016)
+3047 [10,11].GetAttributeValue(40022)
+3047 [10,11].GetAttributeValue(40031)
+3047 [10,11].GetAttributeValue(40004)
+3047 [10,11].GetAttributeValue(40043)
+3047 [10,11].GetAttributeValue(40015)
+3047 [10,11].GetAttributeValue(40013)
+3047 [10,11].Clone()
+3047 [10,11].Clone()
+3047 field.GetSelection() = [10,10]
+3047 [10,10].GetText(256) = ""
+3047 [10,10].CompareEndpoints(Start, [0,11], Start) = 10
+3047 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3047 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3047 [10,10].Clone()
+3047 [10,10].Clone()
+3047 [10,10].CompareEndpoints(Start, [10,10], End) = 0
+3047 [10,10].Clone()
+3047 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+3047 [0,11].CompareEndpoints(Start, [10,10], End) = -10
+3047 [10,10].CompareEndpoints(End, [0,11], End) = -1
+3047 [10,..].ExpandToEnclosingUnit(Character) -> [10,11]
+3047 [0,11].GetText(256) = "big old cat"
+3047 [10,11].GetChildren() = NULL
+4141 -- event 20014
+4141 [0,11].GetText(256) = "big old cat"
+4141 [10,11].Clone()
+4141 field.GetSelection() = [9,9]
+4141 [9,9].GetText(10) = ""
+4141 field.GetSelection() = [9,9]
+4141 [0,11].Compare([0,11]) = 1
+4156 field.GetSelection() = [9,9]
+4156 [9,9].Clone()
+4156 [9,9].Clone()
+4156 [9,9].Clone()
+4156 [9,9].GetAttributeValue(40038)
+4156 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4156 [0,11].Clone()
+4156 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+4156 [0,11].CompareEndpoints(End, [0,11], End) = 0
+4156 [0,11].Clone()
+4156 [0,11].MoveEndpointByRange(End, [0,11], Start)
+4156 [0,0].MoveEndpointByRange(Start, [0,0], End)
+4156 [0,0].Clone()
+4156 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+4156 [0,11].CompareEndpoints(End, [0,11], End) = 0
+4156 [0,11].GetAttributeValue(40013)
+4156 [0,11].GetAttributeValue(40043)
+4156 [0,0].Clone()
+4156 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+4156 [0,4].CompareEndpoints(End, [0,11], End) = -7
+4156 [0,4].Clone()
+4156 [0,4].GetText(-1) = "big "
+4156 [0,4].GetAttributeValue(40033)
+4156 [0,4].GetAttributeValue(40034)
+4156 [0,4].GetAttributeValue(40002)
+4156 [0,4].GetAttributeValue(40005)
+4156 [0,4].GetAttributeValue(40006)
+4156 [0,4].GetAttributeValue(40007)
+4156 [0,4].GetAttributeValue(40014)
+4156 [0,4].GetAttributeValue(40030)
+4156 [0,4].GetAttributeValue(40008)
+4156 [0,4].GetAttributeValue(40001)
+4156 [0,4].GetAttributeValue(40026)
+4156 [0,4].GetAttributeValue(40017)
+4156 [0,4].GetAttributeValue(40016)
+4156 [0,4].GetAttributeValue(40022)
+4156 [0,4].GetAttributeValue(40031)
+4156 [0,4].GetAttributeValue(40004)
+4156 [0,4].GetAttributeValue(40043)
+4156 [0,4].GetAttributeValue(40015)
+4156 [0,4].GetAttributeValue(40013)
+4156 [0,4].GetText(-1) = "big "
+4156 [0,4].Clone()
+4156 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+4156 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+4156 [0,11].Clone()
+4156 [0,11].GetChildren() = NULL
+4156 [0,11].Clone()
+4156 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+4156 [0,4].Clone()
+4156 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+4156 [0,4].MoveEndpointByRange(Start, [0,4], End)
+4156 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+4156 [4,8].CompareEndpoints(End, [0,11], End) = -3
+4156 [4,8].Clone()
+4156 [4,8].GetText(-1) = "old "
+4156 [4,8].MoveEndpointByRange(Start, [4,8], End)
+4156 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+4156 [8,11].CompareEndpoints(End, [0,11], End) = 0
+4156 [8,11].Clone()
+4156 [8,11].GetText(-1) = "cat"
+4156 [0,11].GetText(-1) = "big old cat"
+4156 [0,11].Compare([0,11]) = 1
+4156 [9,9].Compare([10,10]) = 0
+4156 [9,9].Clone()
+4156 [9,9].GetAttributeValue(40015)
+4156 [0,4].Clone()
+4156 [0,4].GetAttributeValue(40033)
+4156 [0,4].GetAttributeValue(40034)
+4156 [0,4].GetAttributeValue(40002)
+4156 [0,4].GetAttributeValue(40005)
+4156 [0,4].GetAttributeValue(40006)
+4156 [0,4].GetAttributeValue(40007)
+4156 [0,4].GetAttributeValue(40014)
+4156 [0,4].GetAttributeValue(40030)
+4156 [0,4].GetAttributeValue(40008)
+4156 [0,4].GetAttributeValue(40001)
+4156 [0,4].GetAttributeValue(40026)
+4156 [0,4].GetAttributeValue(40017)
+4156 [0,4].GetAttributeValue(40016)
+4156 [0,4].GetAttributeValue(40022)
+4156 [0,4].GetAttributeValue(40031)
+4156 [0,4].GetAttributeValue(40004)
+4156 [0,4].GetAttributeValue(40043)
+4156 [0,4].CompareEndpoints(Start, [9,9], Start) = -9
+4156 [0,4].CompareEndpoints(End, [9,9], Start) = -5
+4156 [4,8].Clone()
+4156 [4,8].CompareEndpoints(Start, [9,9], Start) = -5
+4156 [4,8].CompareEndpoints(End, [9,9], Start) = -1
+4156 [8,11].Clone()
+4156 [8,11].CompareEndpoints(Start, [9,9], Start) = -1
+4156 [8,11].CompareEndpoints(End, [9,9], Start) = 2
+4156 [9,9].Clone()
+4156 [8,11].Clone()
+4156 [8,11].GetText(-1) = "cat"
+4156 [8,11].MoveEndpointByRange(End, [9,9], Start)
+4156 [8,9].GetText(-1) = "c"
+4156 [0,0].Clone()
+4156 [0,0].GetAttributeValue(40038)
+4156 [0,0].MoveEndpointByRange(End, [0,0], Start)
+4156 [0,0].MoveEndpointByUnit(End, Line, 1) = 1
+4156 [0,11].Compare([0,11]) = 1
+4156 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4156 [9,9].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4156 [10,11].Clone()
+4156 [10,..].ExpandToEnclosingUnit(Document) -> [0,11]
+4156 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4156 [9,9].Clone()
+4156 [9,9].GetAttributeValue(40038)
+4156 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4156 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,9].CompareEndpoints(Start, [10,11], Start) = -1
+4156 [9,9].CompareEndpoints(End, [10,11], End) = -2
+4156 [10,11].Clone()
+4156 [10,11].GetAttributeValue(40038)
+4156 [10,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4156 [0,11].Compare([0,11]) = 1
+4156 [9,9].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4156 [10,11].Clone()
+4156 [10,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4156 [8,11].Compare([8,11]) = 1
+4156 [9,9].MoveEndpointByUnit(End, Character, 1) = 1
+4156 field.GetSelection() = [9,9]
+4156 [9,10].Clone()
+4156 [9,10].CompareEndpoints(Start, [9,10], End) = -1
+4156 [9,10].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4156 [9,10].GetAttributeValue(40013)
+4156 [9,10].GetText(4) = "a"
+4156 [10,11].GetText(-1) = "t"
+4156 [10,11].Clone()
+4156 [10,11].Clone()
+4156 [10,11].MoveEndpointByRange(End, [10,11], Start)
+4156 [10,10].MoveEndpointByUnit(End, Character, 10) = 1
+4156 [10,11].CompareEndpoints(End, [10,11], End) = 0
+4156 [10,11].GetText(-1) = "t"
+4156 [10,11].MoveEndpointByRange(Start, [10,11], End)
+4156 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+4156 [10,11].GetText(-1) = "t"
+4156 [10,11].Clone()
+4156 [10,11].Clone()
+4156 [10,11].MoveEndpointByRange(Start, [10,11], End)
+4156 [11,11].MoveEndpointByUnit(Start, Character, -10) = -10
+4156 [1,11].CompareEndpoints(Start, [10,11], Start) = -9
+4156 [1,11].MoveEndpointByRange(Start, [10,11], Start)
+4156 [10,11].GetText(-1) = "t"
+4156 [10,11].MoveEndpointByRange(Start, [10,11], End)
+4156 [11,11].MoveEndpointByUnit(Start, Character, -1) = -1
+4156 [10,11].GetText(-1) = "t"
+4156 [9,10].GetText(-1) = "a"
+4156 [9,10].Clone()
+4156 [9,10].Clone()
+4156 [9,10].MoveEndpointByRange(End, [9,10], Start)
+4156 [9,9].MoveEndpointByUnit(End, Character, 10) = 2
+4156 [9,11].CompareEndpoints(End, [9,10], End) = 1
+4156 [9,11].MoveEndpointByRange(End, [9,10], End)
+4156 [9,10].GetText(-1) = "a"
+4156 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4156 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4156 [9,10].GetText(-1) = "a"
+4156 [9,10].Clone()
+4156 [9,10].Clone()
+4156 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4156 [10,10].MoveEndpointByUnit(Start, Character, -10) = -10
+4156 [0,10].CompareEndpoints(Start, [9,10], Start) = -9
+4156 [0,10].MoveEndpointByRange(Start, [9,10], Start)
+4156 [9,10].GetText(-1) = "a"
+4156 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4156 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4156 [9,10].GetText(-1) = "a"
+4156 [10,11].GetAttributeValue(40033)
+4156 [10,11].GetAttributeValue(40034)
+4156 [10,11].GetAttributeValue(40002)
+4156 [10,11].GetAttributeValue(40005)
+4156 [10,11].GetAttributeValue(40006)
+4156 [10,11].GetAttributeValue(40007)
+4156 [10,11].GetAttributeValue(40014)
+4156 [10,11].GetAttributeValue(40030)
+4156 [10,11].GetAttributeValue(40008)
+4156 [10,11].GetAttributeValue(40001)
+4156 [10,11].GetAttributeValue(40026)
+4156 [10,11].GetAttributeValue(40017)
+4156 [10,11].GetAttributeValue(40016)
+4156 [10,11].GetAttributeValue(40022)
+4156 [10,11].GetAttributeValue(40031)
+4156 [10,11].GetAttributeValue(40004)
+4156 [10,11].GetAttributeValue(40043)
+4156 [10,11].GetAttributeValue(40015)
+4156 [10,11].GetAttributeValue(40013)
+4156 [9,10].GetAttributeValue(40033)
+4156 [9,10].GetAttributeValue(40034)
+4156 [9,10].GetAttributeValue(40002)
+4156 [9,10].GetAttributeValue(40005)
+4156 [9,10].GetAttributeValue(40006)
+4156 [9,10].GetAttributeValue(40007)
+4156 [9,10].GetAttributeValue(40014)
+4156 [9,10].GetAttributeValue(40030)
+4156 [9,10].GetAttributeValue(40008)
+4156 [9,10].GetAttributeValue(40001)
+4156 [9,10].GetAttributeValue(40026)
+4156 [9,10].GetAttributeValue(40017)
+4156 [9,10].GetAttributeValue(40016)
+4156 [9,10].GetAttributeValue(40022)
+4156 [9,10].GetAttributeValue(40031)
+4156 [9,10].GetAttributeValue(40004)
+4156 [9,10].GetAttributeValue(40043)
+4156 [9,10].GetAttributeValue(40015)
+4156 [9,10].GetAttributeValue(40013)
+4156 [9,10].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Format) -> [0,11]
+4156 [9,10].GetAttributeValue(40031)
+4156 [9,10].GetAttributeValue(40033)
+4156 [9,10].GetAttributeValue(40034)
+4156 [9,10].GetAttributeValue(40002)
+4156 [9,10].GetAttributeValue(40005)
+4156 [9,10].GetAttributeValue(40006)
+4156 [9,10].GetAttributeValue(40007)
+4156 [9,10].GetAttributeValue(40014)
+4156 [9,10].GetAttributeValue(40030)
+4156 [9,10].GetAttributeValue(40008)
+4156 [9,10].GetAttributeValue(40001)
+4156 [9,10].GetAttributeValue(40026)
+4156 [9,10].GetAttributeValue(40017)
+4156 [9,10].GetAttributeValue(40016)
+4156 [9,10].GetAttributeValue(40022)
+4156 [9,10].GetAttributeValue(40031)
+4156 [9,10].GetAttributeValue(40004)
+4156 [9,10].GetAttributeValue(40043)
+4156 [10,11].GetAttributeValue(40033)
+4156 [10,11].GetAttributeValue(40034)
+4156 [10,11].GetAttributeValue(40002)
+4156 [10,11].GetAttributeValue(40005)
+4156 [10,11].GetAttributeValue(40006)
+4156 [10,11].GetAttributeValue(40007)
+4156 [10,11].GetAttributeValue(40014)
+4156 [10,11].GetAttributeValue(40030)
+4156 [10,11].GetAttributeValue(40008)
+4156 [10,11].GetAttributeValue(40001)
+4156 [10,11].GetAttributeValue(40026)
+4156 [10,11].GetAttributeValue(40017)
+4156 [10,11].GetAttributeValue(40016)
+4156 [10,11].GetAttributeValue(40022)
+4156 [10,11].GetAttributeValue(40031)
+4156 [10,11].GetAttributeValue(40004)
+4156 [10,11].GetAttributeValue(40043)
+4156 [10,11].Clone()
+4156 [10,..].ExpandToEnclosingUnit(Page) -> [0,11]
+4156 [10,11].GetText(-1) = "t"
+4156 [10,11].GetAttributeValue(40013)
+4156 [10,11].GetAttributeValue(40013)
+4156 [10,11].GetAttributeValue(40034)
+4156 [10,11].GetAttributeValue(40033)
+4156 [10,11].GetAttributeValue(40034)
+4156 [10,11].GetAttributeValue(40002)
+4156 [10,11].GetAttributeValue(40005)
+4156 [10,11].GetAttributeValue(40006)
+4156 [10,11].GetAttributeValue(40007)
+4156 [10,11].GetAttributeValue(40014)
+4156 [10,11].GetAttributeValue(40030)
+4156 [10,11].GetAttributeValue(40008)
+4156 [10,11].GetAttributeValue(40001)
+4156 [10,11].GetAttributeValue(40026)
+4156 [10,11].GetAttributeValue(40017)
+4156 [10,11].GetAttributeValue(40016)
+4156 [10,11].GetAttributeValue(40022)
+4156 [10,11].GetAttributeValue(40031)
+4156 [10,11].GetAttributeValue(40004)
+4156 [10,11].GetAttributeValue(40043)
+4156 [10,11].GetAttributeValue(40015)
+4156 [10,11].GetAttributeValue(40013)
+4156 [10,11].Clone()
+4156 [10,11].Clone()
+4156 field.GetSelection() = [9,9]
+4156 [9,9].GetText(256) = ""
+4156 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4156 [9,9].Clone()
+4156 [9,9].Clone()
+4156 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4156 [9,9].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4156 [0,11].CompareEndpoints(Start, [9,9], End) = -9
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4156 [0,11].GetText(256) = "big old cat"
+4156 [10,11].GetChildren() = NULL
+4156 [9,10].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Page) -> [0,11]
+4156 [9,10].GetText(-1) = "a"
+4156 [9,10].GetAttributeValue(40013)
+4156 [9,10].GetAttributeValue(40013)
+4156 [9,10].GetAttributeValue(40034)
+4156 [9,10].GetAttributeValue(40033)
+4156 [9,10].GetAttributeValue(40034)
+4156 [9,10].GetAttributeValue(40002)
+4156 [9,10].GetAttributeValue(40005)
+4156 [9,10].GetAttributeValue(40006)
+4156 [9,10].GetAttributeValue(40007)
+4156 [9,10].GetAttributeValue(40014)
+4156 [9,10].GetAttributeValue(40030)
+4156 [9,10].GetAttributeValue(40008)
+4156 [9,10].GetAttributeValue(40001)
+4156 [9,10].GetAttributeValue(40026)
+4156 [9,10].GetAttributeValue(40017)
+4156 [9,10].GetAttributeValue(40016)
+4156 [9,10].GetAttributeValue(40022)
+4156 [9,10].GetAttributeValue(40031)
+4156 [9,10].GetAttributeValue(40004)
+4156 [9,10].GetAttributeValue(40043)
+4156 [9,10].GetAttributeValue(40015)
+4156 [9,10].GetAttributeValue(40013)
+4156 [9,10].Clone()
+4156 [9,10].Clone()
+4156 field.GetSelection() = [9,9]
+4156 [9,9].GetText(256) = ""
+4156 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4156 [9,9].Clone()
+4156 [9,9].Clone()
+4156 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4156 [9,9].Clone()
+4156 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4156 [0,11].CompareEndpoints(Start, [9,9], End) = -9
+4156 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4156 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4156 [0,11].GetText(256) = "big old cat"
+4156 [9,10].GetChildren() = NULL
+4156 [9,10].Clone()
+4156 field.GetSelection() = [9,9]
+4156 [9,9].GetText(10) = ""
+4156 field.GetSelection() = [9,9]
+4172 [0,11].Compare([0,11]) = 1
+4172 field.GetSelection() = [9,9]
+4172 [9,9].Clone()
+4172 [9,9].Clone()
+4172 [9,9].Clone()
+4172 [9,9].GetAttributeValue(40038)
+4172 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4172 [0,11].Clone()
+4172 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+4172 [0,11].CompareEndpoints(End, [0,11], End) = 0
+4172 [0,11].Clone()
+4172 [0,11].MoveEndpointByRange(End, [0,11], Start)
+4172 [0,0].MoveEndpointByRange(Start, [0,0], End)
+4172 [0,0].Clone()
+4172 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+4172 [0,11].CompareEndpoints(End, [0,11], End) = 0
+4172 [0,11].GetAttributeValue(40013)
+4172 [0,11].GetAttributeValue(40043)
+4172 [0,0].Clone()
+4172 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+4172 [0,4].CompareEndpoints(End, [0,11], End) = -7
+4172 [0,4].Clone()
+4172 [0,4].GetText(-1) = "big "
+4172 [0,4].GetAttributeValue(40033)
+4172 [0,4].GetAttributeValue(40034)
+4172 [0,4].GetAttributeValue(40002)
+4172 [0,4].GetAttributeValue(40005)
+4172 [0,4].GetAttributeValue(40006)
+4172 [0,4].GetAttributeValue(40007)
+4172 [0,4].GetAttributeValue(40014)
+4172 [0,4].GetAttributeValue(40030)
+4172 [0,4].GetAttributeValue(40008)
+4172 [0,4].GetAttributeValue(40001)
+4172 [0,4].GetAttributeValue(40026)
+4172 [0,4].GetAttributeValue(40017)
+4172 [0,4].GetAttributeValue(40016)
+4172 [0,4].GetAttributeValue(40022)
+4172 [0,4].GetAttributeValue(40031)
+4172 [0,4].GetAttributeValue(40004)
+4172 [0,4].GetAttributeValue(40043)
+4172 [0,4].GetAttributeValue(40015)
+4172 [0,4].GetAttributeValue(40013)
+4172 [0,4].GetText(-1) = "big "
+4172 [0,4].Clone()
+4172 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+4172 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+4172 [0,11].Clone()
+4172 [0,11].GetChildren() = NULL
+4172 [0,11].Clone()
+4172 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+4172 [0,4].Clone()
+4172 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+4172 [0,4].MoveEndpointByRange(Start, [0,4], End)
+4172 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+4172 [4,8].CompareEndpoints(End, [0,11], End) = -3
+4172 [4,8].Clone()
+4172 [4,8].GetText(-1) = "old "
+4172 [4,8].MoveEndpointByRange(Start, [4,8], End)
+4172 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+4172 [8,11].CompareEndpoints(End, [0,11], End) = 0
+4172 [8,11].Clone()
+4172 [8,11].GetText(-1) = "cat"
+4172 [0,11].GetText(-1) = "big old cat"
+4172 [0,11].Compare([0,11]) = 1
+4172 [9,9].Compare([9,9]) = 1
+4172 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4172 [9,9].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4172 [9,10].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Document) -> [0,11]
+4172 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+4172 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4172 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4172 [9,9].Clone()
+4172 [9,9].GetAttributeValue(40038)
+4172 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4172 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4172 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4172 [9,9].CompareEndpoints(Start, [9,10], Start) = 0
+4172 [9,9].CompareEndpoints(End, [9,10], End) = -1
+4172 [9,10].Clone()
+4172 [9,10].GetAttributeValue(40038)
+4172 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4172 [0,11].Compare([0,11]) = 1
+4172 [9,9].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4172 [9,10].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+4172 [8,11].Compare([8,11]) = 1
+4172 [9,9].MoveEndpointByUnit(End, Character, 1) = 1
+4172 field.GetSelection() = [9,9]
+4172 [9,10].Clone()
+4172 [9,10].CompareEndpoints(Start, [9,10], End) = -1
+4172 [9,10].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4172 [9,10].GetAttributeValue(40013)
+4172 [9,10].GetText(4) = "a"
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].Clone()
+4172 [9,10].Clone()
+4172 [9,10].MoveEndpointByRange(End, [9,10], Start)
+4172 [9,9].MoveEndpointByUnit(End, Character, 10) = 2
+4172 [9,11].CompareEndpoints(End, [9,10], End) = 1
+4172 [9,11].MoveEndpointByRange(End, [9,10], End)
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].Clone()
+4172 [9,10].Clone()
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -10) = -10
+4172 [0,10].CompareEndpoints(Start, [9,10], Start) = -9
+4172 [0,10].MoveEndpointByRange(Start, [9,10], Start)
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].Clone()
+4172 [9,10].Clone()
+4172 [9,10].MoveEndpointByRange(End, [9,10], Start)
+4172 [9,9].MoveEndpointByUnit(End, Character, 10) = 2
+4172 [9,11].CompareEndpoints(End, [9,10], End) = 1
+4172 [9,11].MoveEndpointByRange(End, [9,10], End)
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].Clone()
+4172 [9,10].Clone()
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -10) = -10
+4172 [0,10].CompareEndpoints(Start, [9,10], Start) = -9
+4172 [0,10].MoveEndpointByRange(Start, [9,10], Start)
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].MoveEndpointByRange(Start, [9,10], End)
+4172 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+4172 [9,10].GetText(-1) = "a"
+4172 [9,10].GetAttributeValue(40033)
+4172 [9,10].GetAttributeValue(40034)
+4172 [9,10].GetAttributeValue(40002)
+4172 [9,10].GetAttributeValue(40005)
+4172 [9,10].GetAttributeValue(40006)
+4172 [9,10].GetAttributeValue(40007)
+4172 [9,10].GetAttributeValue(40014)
+4172 [9,10].GetAttributeValue(40030)
+4172 [9,10].GetAttributeValue(40008)
+4172 [9,10].GetAttributeValue(40001)
+4172 [9,10].GetAttributeValue(40026)
+4172 [9,10].GetAttributeValue(40017)
+4172 [9,10].GetAttributeValue(40016)
+4172 [9,10].GetAttributeValue(40022)
+4172 [9,10].GetAttributeValue(40031)
+4172 [9,10].GetAttributeValue(40004)
+4172 [9,10].GetAttributeValue(40043)
+4172 [9,10].GetAttributeValue(40015)
+4172 [9,10].GetAttributeValue(40013)
+4172 [9,10].GetAttributeValue(40033)
+4172 [9,10].GetAttributeValue(40034)
+4172 [9,10].GetAttributeValue(40002)
+4172 [9,10].GetAttributeValue(40005)
+4172 [9,10].GetAttributeValue(40006)
+4172 [9,10].GetAttributeValue(40007)
+4172 [9,10].GetAttributeValue(40014)
+4172 [9,10].GetAttributeValue(40030)
+4172 [9,10].GetAttributeValue(40008)
+4172 [9,10].GetAttributeValue(40001)
+4172 [9,10].GetAttributeValue(40026)
+4172 [9,10].GetAttributeValue(40017)
+4172 [9,10].GetAttributeValue(40016)
+4172 [9,10].GetAttributeValue(40022)
+4172 [9,10].GetAttributeValue(40031)
+4172 [9,10].GetAttributeValue(40004)
+4172 [9,10].GetAttributeValue(40043)
+4172 [9,10].GetAttributeValue(40015)
+4172 [9,10].GetAttributeValue(40013)
+4172 [9,10].Clone()
+4172 [9,..].ExpandToEnclosingUnit(Format) -> [0,11]
+4172 [9,10].GetAttributeValue(40031)
+4172 [9,10].GetAttributeValue(40033)
+4172 [9,10].GetAttributeValue(40034)
+4172 [9,10].GetAttributeValue(40002)
+4172 [9,10].GetAttributeValue(40005)
+4172 [9,10].GetAttributeValue(40006)
+4172 [9,10].GetAttributeValue(40007)
+4172 [9,10].GetAttributeValue(40014)
+4172 [9,10].GetAttributeValue(40030)
+4172 [9,10].GetAttributeValue(40008)
+4172 [9,10].GetAttributeValue(40001)
+4172 [9,10].GetAttributeValue(40026)
+4172 [9,10].GetAttributeValue(40017)
+4172 [9,10].GetAttributeValue(40016)
+4172 [9,10].GetAttributeValue(40022)
+4172 [9,10].GetAttributeValue(40031)
+4172 [9,10].GetAttributeValue(40004)
+4172 [9,10].GetAttributeValue(40043)
+4172 [9,10].GetAttributeValue(40033)
+4172 [9,10].GetAttributeValue(40034)
+4172 [9,10].GetAttributeValue(40002)
+4172 [9,10].GetAttributeValue(40005)
+4172 [9,10].GetAttributeValue(40006)
+4172 [9,10].GetAttributeValue(40007)
+4172 [9,10].GetAttributeValue(40014)
+4172 [9,10].GetAttributeValue(40030)
+4172 [9,10].GetAttributeValue(40008)
+4172 [9,10].GetAttributeValue(40001)
+4172 [9,10].GetAttributeValue(40026)
+4172 [9,10].GetAttributeValue(40017)
+4172 [9,10].GetAttributeValue(40016)
+4172 [9,10].GetAttributeValue(40022)
+4172 [9,10].GetAttributeValue(40031)
+4172 [9,10].GetAttributeValue(40004)
+4172 [9,10].GetAttributeValue(40043)
+4187 [9,10].Clone()
+4187 [9,..].ExpandToEnclosingUnit(Page) -> [0,11]
+4187 [9,10].GetText(-1) = "a"
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].GetAttributeValue(40034)
+4187 [9,10].GetAttributeValue(40033)
+4187 [9,10].GetAttributeValue(40034)
+4187 [9,10].GetAttributeValue(40002)
+4187 [9,10].GetAttributeValue(40005)
+4187 [9,10].GetAttributeValue(40006)
+4187 [9,10].GetAttributeValue(40007)
+4187 [9,10].GetAttributeValue(40014)
+4187 [9,10].GetAttributeValue(40030)
+4187 [9,10].GetAttributeValue(40008)
+4187 [9,10].GetAttributeValue(40001)
+4187 [9,10].GetAttributeValue(40026)
+4187 [9,10].GetAttributeValue(40017)
+4187 [9,10].GetAttributeValue(40016)
+4187 [9,10].GetAttributeValue(40022)
+4187 [9,10].GetAttributeValue(40031)
+4187 [9,10].GetAttributeValue(40004)
+4187 [9,10].GetAttributeValue(40043)
+4187 [9,10].GetAttributeValue(40015)
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].Clone()
+4187 [9,10].Clone()
+4187 field.GetSelection() = [9,9]
+4187 [9,9].GetText(256) = ""
+4187 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4187 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4187 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4187 [9,9].Clone()
+4187 [9,9].Clone()
+4187 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4187 [9,9].Clone()
+4187 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4187 [0,11].CompareEndpoints(Start, [9,9], End) = -9
+4187 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4187 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4187 [0,11].GetText(256) = "big old cat"
+4187 [9,10].GetChildren() = NULL
+4187 [9,10].Clone()
+4187 [9,..].ExpandToEnclosingUnit(Page) -> [0,11]
+4187 [9,10].GetText(-1) = "a"
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].GetAttributeValue(40034)
+4187 [9,10].GetAttributeValue(40033)
+4187 [9,10].GetAttributeValue(40034)
+4187 [9,10].GetAttributeValue(40002)
+4187 [9,10].GetAttributeValue(40005)
+4187 [9,10].GetAttributeValue(40006)
+4187 [9,10].GetAttributeValue(40007)
+4187 [9,10].GetAttributeValue(40014)
+4187 [9,10].GetAttributeValue(40030)
+4187 [9,10].GetAttributeValue(40008)
+4187 [9,10].GetAttributeValue(40001)
+4187 [9,10].GetAttributeValue(40026)
+4187 [9,10].GetAttributeValue(40017)
+4187 [9,10].GetAttributeValue(40016)
+4187 [9,10].GetAttributeValue(40022)
+4187 [9,10].GetAttributeValue(40031)
+4187 [9,10].GetAttributeValue(40004)
+4187 [9,10].GetAttributeValue(40043)
+4187 [9,10].GetAttributeValue(40015)
+4187 [9,10].GetAttributeValue(40013)
+4187 [9,10].Clone()
+4187 [9,10].Clone()
+4187 field.GetSelection() = [9,9]
+4187 [9,9].GetText(256) = ""
+4187 [9,9].CompareEndpoints(Start, [0,11], Start) = 9
+4187 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4187 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4187 [9,9].Clone()
+4187 [9,9].Clone()
+4187 [9,9].CompareEndpoints(Start, [9,9], End) = 0
+4187 [9,9].Clone()
+4187 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+4187 [0,11].CompareEndpoints(Start, [9,9], End) = -9
+4187 [9,9].CompareEndpoints(End, [0,11], End) = -2
+4187 [9,..].ExpandToEnclosingUnit(Character) -> [9,10]
+4187 [0,11].GetText(256) = "big old cat"
+4187 [9,10].GetChildren() = NULL
+5281 -- event 20014
+5281 [0,11].GetText(256) = "big old cat"
+5281 [9,10].Clone()
+5281 field.GetSelection() = [8,8]
+5281 [8,8].GetText(10) = ""
+5281 field.GetSelection() = [8,8]
+5297 [0,11].Compare([0,11]) = 1
+5297 field.GetSelection() = [8,8]
+5297 [8,8].Clone()
+5297 [8,8].Clone()
+5297 [8,8].Clone()
+5297 [8,8].GetAttributeValue(40038)
+5297 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5297 [0,11].Clone()
+5297 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+5297 [0,11].CompareEndpoints(End, [0,11], End) = 0
+5297 [0,11].Clone()
+5297 [0,11].MoveEndpointByRange(End, [0,11], Start)
+5297 [0,0].MoveEndpointByRange(Start, [0,0], End)
+5297 [0,0].Clone()
+5297 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+5297 [0,11].CompareEndpoints(End, [0,11], End) = 0
+5297 [0,11].GetAttributeValue(40013)
+5297 [0,11].GetAttributeValue(40043)
+5297 [0,0].Clone()
+5297 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+5297 [0,4].CompareEndpoints(End, [0,11], End) = -7
+5297 [0,4].Clone()
+5297 [0,4].GetText(-1) = "big "
+5297 [0,4].GetAttributeValue(40033)
+5297 [0,4].GetAttributeValue(40034)
+5297 [0,4].GetAttributeValue(40002)
+5297 [0,4].GetAttributeValue(40005)
+5297 [0,4].GetAttributeValue(40006)
+5297 [0,4].GetAttributeValue(40007)
+5297 [0,4].GetAttributeValue(40014)
+5297 [0,4].GetAttributeValue(40030)
+5297 [0,4].GetAttributeValue(40008)
+5297 [0,4].GetAttributeValue(40001)
+5297 [0,4].GetAttributeValue(40026)
+5297 [0,4].GetAttributeValue(40017)
+5297 [0,4].GetAttributeValue(40016)
+5297 [0,4].GetAttributeValue(40022)
+5297 [0,4].GetAttributeValue(40031)
+5297 [0,4].GetAttributeValue(40004)
+5297 [0,4].GetAttributeValue(40043)
+5297 [0,4].GetAttributeValue(40015)
+5297 [0,4].GetAttributeValue(40013)
+5297 [0,4].GetText(-1) = "big "
+5297 [0,4].Clone()
+5297 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+5297 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+5297 [0,11].Clone()
+5297 [0,11].GetChildren() = NULL
+5297 [0,11].Clone()
+5297 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+5297 [0,4].Clone()
+5297 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+5297 [0,4].MoveEndpointByRange(Start, [0,4], End)
+5297 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+5297 [4,8].CompareEndpoints(End, [0,11], End) = -3
+5297 [4,8].Clone()
+5297 [4,8].GetText(-1) = "old "
+5297 [4,8].MoveEndpointByRange(Start, [4,8], End)
+5297 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+5297 [8,11].CompareEndpoints(End, [0,11], End) = 0
+5297 [8,11].Clone()
+5297 [8,11].GetText(-1) = "cat"
+5297 [0,11].GetText(-1) = "big old cat"
+5297 [0,11].Compare([0,11]) = 1
+5297 [8,8].Compare([9,9]) = 0
+5297 [8,8].Clone()
+5297 [8,8].GetAttributeValue(40015)
+5297 [0,4].Clone()
+5297 [0,4].GetAttributeValue(40033)
+5297 [0,4].GetAttributeValue(40034)
+5297 [0,4].GetAttributeValue(40002)
+5297 [0,4].GetAttributeValue(40005)
+5297 [0,4].GetAttributeValue(40006)
+5297 [0,4].GetAttributeValue(40007)
+5297 [0,4].GetAttributeValue(40014)
+5297 [0,4].GetAttributeValue(40030)
+5297 [0,4].GetAttributeValue(40008)
+5297 [0,4].GetAttributeValue(40001)
+5297 [0,4].GetAttributeValue(40026)
+5297 [0,4].GetAttributeValue(40017)
+5297 [0,4].GetAttributeValue(40016)
+5297 [0,4].GetAttributeValue(40022)
+5297 [0,4].GetAttributeValue(40031)
+5297 [0,4].GetAttributeValue(40004)
+5297 [0,4].GetAttributeValue(40043)
+5297 [0,4].CompareEndpoints(Start, [8,8], Start) = -8
+5297 [0,4].CompareEndpoints(End, [8,8], Start) = -4
+5297 [4,8].Clone()
+5297 [4,8].CompareEndpoints(Start, [8,8], Start) = -4
+5297 [4,8].CompareEndpoints(End, [8,8], Start) = 0
+5297 [8,11].Clone()
+5297 [8,11].CompareEndpoints(Start, [8,8], Start) = 0
+5297 [8,11].CompareEndpoints(End, [8,8], Start) = 3
+5297 [8,8].Clone()
+5297 [8,11].Clone()
+5297 [8,11].GetText(-1) = "cat"
+5297 [8,11].MoveEndpointByRange(End, [8,8], Start)
+5297 [8,8].GetText(-1) = ""
+5297 [0,0].Clone()
+5297 [0,0].GetAttributeValue(40038)
+5297 [0,0].MoveEndpointByRange(End, [0,0], Start)
+5297 [0,0].MoveEndpointByUnit(End, Line, 1) = 1
+5297 [0,11].Compare([0,11]) = 1
+5297 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5297 [8,8].Clone()
+5297 [8,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5297 [9,10].Clone()
+5297 [9,..].ExpandToEnclosingUnit(Document) -> [0,11]
+5297 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+5297 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5297 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5297 [8,8].Clone()
+5297 [8,8].GetAttributeValue(40038)
+5297 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5297 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5297 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5297 [8,8].CompareEndpoints(Start, [9,10], Start) = -1
+5297 [8,8].CompareEndpoints(End, [9,10], End) = -2
+5297 [9,10].Clone()
+5297 [9,10].GetAttributeValue(40038)
+5297 [9,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5297 [0,11].Compare([0,11]) = 1
+5297 [8,8].Clone()
+5297 [8,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5297 [9,10].Clone()
+5297 [9,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5297 [8,11].Compare([8,11]) = 1
+5297 [8,8].MoveEndpointByUnit(End, Character, 1) = 1
+5297 field.GetSelection() = [8,8]
+5297 [8,9].Clone()
+5297 [8,9].CompareEndpoints(Start, [8,9], End) = -1
+5297 [8,9].Clone()
+5297 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5297 [8,9].GetAttributeValue(40013)
+5297 [8,9].GetText(4) = "c"
+5297 [9,10].GetText(-1) = "a"
+5297 [9,10].Clone()
+5297 [9,10].Clone()
+5297 [9,10].MoveEndpointByRange(End, [9,10], Start)
+5297 [9,9].MoveEndpointByUnit(End, Character, 10) = 2
+5297 [9,11].CompareEndpoints(End, [9,10], End) = 1
+5297 [9,11].MoveEndpointByRange(End, [9,10], End)
+5297 [9,10].GetText(-1) = "a"
+5297 [9,10].MoveEndpointByRange(Start, [9,10], End)
+5297 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+5297 [9,10].GetText(-1) = "a"
+5297 [9,10].Clone()
+5297 [9,10].Clone()
+5297 [9,10].MoveEndpointByRange(Start, [9,10], End)
+5297 [10,10].MoveEndpointByUnit(Start, Character, -10) = -10
+5297 [0,10].CompareEndpoints(Start, [9,10], Start) = -9
+5297 [0,10].MoveEndpointByRange(Start, [9,10], Start)
+5297 [9,10].GetText(-1) = "a"
+5297 [9,10].MoveEndpointByRange(Start, [9,10], End)
+5297 [10,10].MoveEndpointByUnit(Start, Character, -1) = -1
+5297 [9,10].GetText(-1) = "a"
+5297 [8,9].GetText(-1) = "c"
+5297 [8,9].Clone()
+5297 [8,9].Clone()
+5297 [8,9].MoveEndpointByRange(End, [8,9], Start)
+5297 [8,8].MoveEndpointByUnit(End, Character, 10) = 3
+5297 [8,11].CompareEndpoints(End, [8,9], End) = 2
+5297 [8,11].MoveEndpointByRange(End, [8,9], End)
+5297 [8,9].GetText(-1) = "c"
+5297 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5297 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5297 [8,9].GetText(-1) = "c"
+5297 [8,9].Clone()
+5297 [8,9].Clone()
+5297 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5297 [9,9].MoveEndpointByUnit(Start, Character, -10) = -9
+5297 [0,9].CompareEndpoints(Start, [8,9], Start) = -8
+5297 [0,9].MoveEndpointByRange(Start, [8,9], Start)
+5297 [8,9].GetText(-1) = "c"
+5297 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5297 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5297 [8,9].GetText(-1) = "c"
+5297 [9,10].GetAttributeValue(40033)
+5297 [9,10].GetAttributeValue(40034)
+5297 [9,10].GetAttributeValue(40002)
+5297 [9,10].GetAttributeValue(40005)
+5297 [9,10].GetAttributeValue(40006)
+5297 [9,10].GetAttributeValue(40007)
+5297 [9,10].GetAttributeValue(40014)
+5297 [9,10].GetAttributeValue(40030)
+5297 [9,10].GetAttributeValue(40008)
+5297 [9,10].GetAttributeValue(40001)
+5297 [9,10].GetAttributeValue(40026)
+5297 [9,10].GetAttributeValue(40017)
+5297 [9,10].GetAttributeValue(40016)
+5297 [9,10].GetAttributeValue(40022)
+5297 [9,10].GetAttributeValue(40031)
+5297 [9,10].GetAttributeValue(40004)
+5297 [9,10].GetAttributeValue(40043)
+5297 [9,10].GetAttributeValue(40015)
+5297 [9,10].GetAttributeValue(40013)
+5297 [8,9].GetAttributeValue(40033)
+5297 [8,9].GetAttributeValue(40034)
+5297 [8,9].GetAttributeValue(40002)
+5297 [8,9].GetAttributeValue(40005)
+5297 [8,9].GetAttributeValue(40006)
+5297 [8,9].GetAttributeValue(40007)
+5297 [8,9].GetAttributeValue(40014)
+5297 [8,9].GetAttributeValue(40030)
+5297 [8,9].GetAttributeValue(40008)
+5297 [8,9].GetAttributeValue(40001)
+5297 [8,9].GetAttributeValue(40026)
+5297 [8,9].GetAttributeValue(40017)
+5297 [8,9].GetAttributeValue(40016)
+5297 [8,9].GetAttributeValue(40022)
+5297 [8,9].GetAttributeValue(40031)
+5297 [8,9].GetAttributeValue(40004)
+5297 [8,9].GetAttributeValue(40043)
+5297 [8,9].GetAttributeValue(40015)
+5297 [8,9].GetAttributeValue(40013)
+5297 [8,9].Clone()
+5297 [8,..].ExpandToEnclosingUnit(Format) -> [0,11]
+5297 [8,9].GetAttributeValue(40031)
+5297 [8,9].GetAttributeValue(40033)
+5297 [8,9].GetAttributeValue(40034)
+5297 [8,9].GetAttributeValue(40002)
+5297 [8,9].GetAttributeValue(40005)
+5297 [8,9].GetAttributeValue(40006)
+5297 [8,9].GetAttributeValue(40007)
+5297 [8,9].GetAttributeValue(40014)
+5297 [8,9].GetAttributeValue(40030)
+5297 [8,9].GetAttributeValue(40008)
+5297 [8,9].GetAttributeValue(40001)
+5297 [8,9].GetAttributeValue(40026)
+5297 [8,9].GetAttributeValue(40017)
+5297 [8,9].GetAttributeValue(40016)
+5297 [8,9].GetAttributeValue(40022)
+5297 [8,9].GetAttributeValue(40031)
+5297 [8,9].GetAttributeValue(40004)
+5297 [8,9].GetAttributeValue(40043)
+5297 [9,10].GetAttributeValue(40033)
+5297 [9,10].GetAttributeValue(40034)
+5297 [9,10].GetAttributeValue(40002)
+5297 [9,10].GetAttributeValue(40005)
+5297 [9,10].GetAttributeValue(40006)
+5297 [9,10].GetAttributeValue(40007)
+5297 [9,10].GetAttributeValue(40014)
+5297 [9,10].GetAttributeValue(40030)
+5297 [9,10].GetAttributeValue(40008)
+5297 [9,10].GetAttributeValue(40001)
+5297 [9,10].GetAttributeValue(40026)
+5297 [9,10].GetAttributeValue(40017)
+5297 [9,10].GetAttributeValue(40016)
+5297 [9,10].GetAttributeValue(40022)
+5297 [9,10].GetAttributeValue(40031)
+5297 [9,10].GetAttributeValue(40004)
+5297 [9,10].GetAttributeValue(40043)
+5312 [9,10].Clone()
+5312 [9,..].ExpandToEnclosingUnit(Page) -> [0,11]
+5312 [9,10].GetText(-1) = "a"
+5312 [9,10].GetAttributeValue(40013)
+5312 [9,10].GetAttributeValue(40013)
+5312 [9,10].GetAttributeValue(40034)
+5312 [9,10].GetAttributeValue(40033)
+5312 [9,10].GetAttributeValue(40034)
+5312 [9,10].GetAttributeValue(40002)
+5312 [9,10].GetAttributeValue(40005)
+5312 [9,10].GetAttributeValue(40006)
+5312 [9,10].GetAttributeValue(40007)
+5312 [9,10].GetAttributeValue(40014)
+5312 [9,10].GetAttributeValue(40030)
+5312 [9,10].GetAttributeValue(40008)
+5312 [9,10].GetAttributeValue(40001)
+5312 [9,10].GetAttributeValue(40026)
+5312 [9,10].GetAttributeValue(40017)
+5312 [9,10].GetAttributeValue(40016)
+5312 [9,10].GetAttributeValue(40022)
+5312 [9,10].GetAttributeValue(40031)
+5312 [9,10].GetAttributeValue(40004)
+5312 [9,10].GetAttributeValue(40043)
+5312 [9,10].GetAttributeValue(40015)
+5312 [9,10].GetAttributeValue(40013)
+5312 [9,10].Clone()
+5312 [9,10].Clone()
+5312 field.GetSelection() = [8,8]
+5312 [8,8].GetText(256) = ""
+5312 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5312 [8,8].Clone()
+5312 [8,8].Clone()
+5312 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5312 [8,8].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5312 [0,11].CompareEndpoints(Start, [8,8], End) = -8
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5312 [0,11].GetText(256) = "big old cat"
+5312 [9,10].GetChildren() = NULL
+5312 [8,9].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Page) -> [0,11]
+5312 [8,9].GetText(-1) = "c"
+5312 [8,9].GetAttributeValue(40013)
+5312 [8,9].GetAttributeValue(40013)
+5312 [8,9].GetAttributeValue(40034)
+5312 [8,9].GetAttributeValue(40033)
+5312 [8,9].GetAttributeValue(40034)
+5312 [8,9].GetAttributeValue(40002)
+5312 [8,9].GetAttributeValue(40005)
+5312 [8,9].GetAttributeValue(40006)
+5312 [8,9].GetAttributeValue(40007)
+5312 [8,9].GetAttributeValue(40014)
+5312 [8,9].GetAttributeValue(40030)
+5312 [8,9].GetAttributeValue(40008)
+5312 [8,9].GetAttributeValue(40001)
+5312 [8,9].GetAttributeValue(40026)
+5312 [8,9].GetAttributeValue(40017)
+5312 [8,9].GetAttributeValue(40016)
+5312 [8,9].GetAttributeValue(40022)
+5312 [8,9].GetAttributeValue(40031)
+5312 [8,9].GetAttributeValue(40004)
+5312 [8,9].GetAttributeValue(40043)
+5312 [8,9].GetAttributeValue(40015)
+5312 [8,9].GetAttributeValue(40013)
+5312 [8,9].Clone()
+5312 [8,9].Clone()
+5312 field.GetSelection() = [8,8]
+5312 [8,8].GetText(256) = ""
+5312 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5312 [8,8].Clone()
+5312 [8,8].Clone()
+5312 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5312 [8,8].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5312 [0,11].CompareEndpoints(Start, [8,8], End) = -8
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5312 [0,11].GetText(256) = "big old cat"
+5312 [8,9].GetChildren() = NULL
+5312 [8,9].Clone()
+5312 field.GetSelection() = [8,8]
+5312 [8,8].GetText(10) = ""
+5312 field.GetSelection() = [8,8]
+5312 [0,11].Compare([0,11]) = 1
+5312 field.GetSelection() = [8,8]
+5312 [8,8].Clone()
+5312 [8,8].Clone()
+5312 [8,8].Clone()
+5312 [8,8].GetAttributeValue(40038)
+5312 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5312 [0,11].Clone()
+5312 [0,11].CompareEndpoints(Start, [0,11], Start) = 0
+5312 [0,11].CompareEndpoints(End, [0,11], End) = 0
+5312 [0,11].Clone()
+5312 [0,11].MoveEndpointByRange(End, [0,11], Start)
+5312 [0,0].MoveEndpointByRange(Start, [0,0], End)
+5312 [0,0].Clone()
+5312 [0,0].MoveEndpointByUnit(End, Format, 1) = 1
+5312 [0,11].CompareEndpoints(End, [0,11], End) = 0
+5312 [0,11].GetAttributeValue(40013)
+5312 [0,11].GetAttributeValue(40043)
+5312 [0,0].Clone()
+5312 [0,0].MoveEndpointByUnit(End, Word, 1) = 1
+5312 [0,4].CompareEndpoints(End, [0,11], End) = -7
+5312 [0,4].Clone()
+5312 [0,4].GetText(-1) = "big "
+5312 [0,4].GetAttributeValue(40033)
+5312 [0,4].GetAttributeValue(40034)
+5312 [0,4].GetAttributeValue(40002)
+5312 [0,4].GetAttributeValue(40005)
+5312 [0,4].GetAttributeValue(40006)
+5312 [0,4].GetAttributeValue(40007)
+5312 [0,4].GetAttributeValue(40014)
+5312 [0,4].GetAttributeValue(40030)
+5312 [0,4].GetAttributeValue(40008)
+5312 [0,4].GetAttributeValue(40001)
+5312 [0,4].GetAttributeValue(40026)
+5312 [0,4].GetAttributeValue(40017)
+5312 [0,4].GetAttributeValue(40016)
+5312 [0,4].GetAttributeValue(40022)
+5312 [0,4].GetAttributeValue(40031)
+5312 [0,4].GetAttributeValue(40004)
+5312 [0,4].GetAttributeValue(40043)
+5312 [0,4].GetAttributeValue(40015)
+5312 [0,4].GetAttributeValue(40013)
+5312 [0,4].GetText(-1) = "big "
+5312 [0,4].Clone()
+5312 [0,..].ExpandToEnclosingUnit(Format) -> [0,11]
+5312 [0,11].MoveEndpointByRange(Start, [0,4], Start)
+5312 [0,11].Clone()
+5312 [0,11].GetChildren() = NULL
+5312 [0,11].Clone()
+5312 [0,..].ExpandToEnclosingUnit(Document) -> [0,11]
+5312 [0,4].Clone()
+5312 [0,..].ExpandToEnclosingUnit(Character) -> [0,1]
+5312 [0,4].MoveEndpointByRange(Start, [0,4], End)
+5312 [4,4].MoveEndpointByUnit(End, Word, 1) = 1
+5312 [4,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [4,8].Clone()
+5312 [4,8].GetText(-1) = "old "
+5312 [4,8].MoveEndpointByRange(Start, [4,8], End)
+5312 [8,8].MoveEndpointByUnit(End, Word, 1) = 1
+5312 [8,11].CompareEndpoints(End, [0,11], End) = 0
+5312 [8,11].Clone()
+5312 [8,11].GetText(-1) = "cat"
+5312 [0,11].GetText(-1) = "big old cat"
+5312 [0,11].Compare([0,11]) = 1
+5312 [8,8].Compare([8,8]) = 1
+5312 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5312 [8,8].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5312 [8,9].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Document) -> [0,11]
+5312 [0,11].CompareEndpoints(Start, [0,11], End) = -11
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5312 [8,8].Clone()
+5312 [8,8].GetAttributeValue(40038)
+5312 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5312 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5312 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5312 [8,8].CompareEndpoints(Start, [8,9], Start) = 0
+5312 [8,8].CompareEndpoints(End, [8,9], End) = -1
+5312 [8,9].Clone()
+5312 [8,9].GetAttributeValue(40038)
+5312 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5312 [0,11].Compare([0,11]) = 1
+5312 [8,8].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5312 [8,9].Clone()
+5312 [8,..].ExpandToEnclosingUnit(Word) -> [8,11]
+5312 [8,11].Compare([8,11]) = 1
+5312 [8,8].MoveEndpointByUnit(End, Character, 1) = 1
+5312 field.GetSelection() = [8,8]
+5328 [8,9].Clone()
+5328 [8,9].CompareEndpoints(Start, [8,9], End) = -1
+5328 [8,9].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetText(4) = "c"
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 [8,9].MoveEndpointByRange(End, [8,9], Start)
+5328 [8,8].MoveEndpointByUnit(End, Character, 10) = 3
+5328 [8,11].CompareEndpoints(End, [8,9], End) = 2
+5328 [8,11].MoveEndpointByRange(End, [8,9], End)
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -10) = -9
+5328 [0,9].CompareEndpoints(Start, [8,9], Start) = -8
+5328 [0,9].MoveEndpointByRange(Start, [8,9], Start)
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 [8,9].MoveEndpointByRange(End, [8,9], Start)
+5328 [8,8].MoveEndpointByUnit(End, Character, 10) = 3
+5328 [8,11].CompareEndpoints(End, [8,9], End) = 2
+5328 [8,11].MoveEndpointByRange(End, [8,9], End)
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -10) = -9
+5328 [0,9].CompareEndpoints(Start, [8,9], Start) = -8
+5328 [0,9].MoveEndpointByRange(Start, [8,9], Start)
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].MoveEndpointByRange(Start, [8,9], End)
+5328 [9,9].MoveEndpointByUnit(Start, Character, -1) = -1
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].GetAttributeValue(40015)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].GetAttributeValue(40015)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Format) -> [0,11]
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Page) -> [0,11]
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].GetAttributeValue(40015)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 field.GetSelection() = [8,8]
+5328 [8,8].GetText(256) = ""
+5328 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5328 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5328 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5328 [8,8].Clone()
+5328 [8,8].Clone()
+5328 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5328 [8,8].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5328 [0,11].CompareEndpoints(Start, [8,8], End) = -8
+5328 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5328 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5328 [0,11].GetText(256) = "big old cat"
+5328 [8,9].GetChildren() = NULL
+5328 [8,9].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Page) -> [0,11]
+5328 [8,9].GetText(-1) = "c"
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40033)
+5328 [8,9].GetAttributeValue(40034)
+5328 [8,9].GetAttributeValue(40002)
+5328 [8,9].GetAttributeValue(40005)
+5328 [8,9].GetAttributeValue(40006)
+5328 [8,9].GetAttributeValue(40007)
+5328 [8,9].GetAttributeValue(40014)
+5328 [8,9].GetAttributeValue(40030)
+5328 [8,9].GetAttributeValue(40008)
+5328 [8,9].GetAttributeValue(40001)
+5328 [8,9].GetAttributeValue(40026)
+5328 [8,9].GetAttributeValue(40017)
+5328 [8,9].GetAttributeValue(40016)
+5328 [8,9].GetAttributeValue(40022)
+5328 [8,9].GetAttributeValue(40031)
+5328 [8,9].GetAttributeValue(40004)
+5328 [8,9].GetAttributeValue(40043)
+5328 [8,9].GetAttributeValue(40015)
+5328 [8,9].GetAttributeValue(40013)
+5328 [8,9].Clone()
+5328 [8,9].Clone()
+5328 field.GetSelection() = [8,8]
+5328 [8,8].GetText(256) = ""
+5328 [8,8].CompareEndpoints(Start, [0,11], Start) = 8
+5328 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5328 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5328 [8,8].Clone()
+5328 [8,8].Clone()
+5328 [8,8].CompareEndpoints(Start, [8,8], End) = 0
+5328 [8,8].Clone()
+5328 [8,..].ExpandToEnclosingUnit(Line) -> [0,11]
+5328 [0,11].CompareEndpoints(Start, [8,8], End) = -8
+5328 [8,8].CompareEndpoints(End, [0,11], End) = -3
+5328 [8,..].ExpandToEnclosingUnit(Character) -> [8,9]
+5328 [0,11].GetText(256) = "big old cat"
+5328 [8,9].GetChildren() = NULL

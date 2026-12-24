@@ -1,0 +1,183 @@
+{
+ "windows": 26300,
+ "cases": {
+  "new-objects": "..\\\\repro\\\\bin\\\\field-breakable.exe new-objects",
+  "any-thread": "..\\\\repro\\\\bin\\\\field-breakable.exe any-thread",
+  "no-focus-event": "..\\\\repro\\\\bin\\\\field-breakable.exe no-focus-event"
+ },
+ "keys": [
+  "left",
+  "left",
+  "ctrl+left"
+ ],
+ "runs": {
+  "new-objects": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ],
+  "any-thread": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ],
+  "no-focus-event": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ]
+ }
+}

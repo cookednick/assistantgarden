@@ -1,0 +1,297 @@
+{
+ "windows": 26300,
+ "cases": {
+  "client-side": "..\\\\repro\\\\bin\\\\field-breakable.exe client-side",
+  "nameless-window": "..\\\\repro\\\\bin\\\\field-breakable.exe nameless-window",
+  "no-selection-event": "..\\\\repro\\\\bin\\\\field-breakable.exe no-selection-event",
+  "hidden-unknown": "..\\\\repro\\\\bin\\\\field-breakable.exe hidden-unknown",
+  "rects-null": "..\\\\repro\\\\bin\\\\field-breakable.exe rects-null"
+ },
+ "keys": [
+  "left",
+  "left",
+  "ctrl+left"
+ ],
+ "runs": {
+  "client-side": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ]
+  ],
+  "nameless-window": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ],
+  "no-selection-event": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "left",
+     ""
+    ],
+    [
+     "ctrl+left",
+     ""
+    ]
+   ]
+  ],
+  "hidden-unknown": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ],
+  "rects-null": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "ctrl+left",
+     "cat"
+    ]
+   ]
+  ]
+ }
+}

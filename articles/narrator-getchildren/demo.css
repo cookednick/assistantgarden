@@ -1,0 +1,21 @@
+.waves { overflow-x: auto; }
+.waves svg { display: block; min-width: 40rem; width: 100%; height: auto; }
+/* The field to try */
+.try { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem; margin-bottom: 1.5rem; }
+.try fieldset { border: 0; padding: 0; margin: 0 0 1.1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; align-items: baseline; }
+.try legend { float: left; margin-right: 1rem; font-weight: 600; }
+.try label { cursor: pointer; }
+.field { position: relative; background: #fff; color: #10161d; border: 1px solid #7b8794; border-bottom: 2px solid #10161d; border-radius: 3px; padding: .7rem .9rem; font-size: clamp(1.7rem, 7vw, 2.4rem); line-height: 1.3; letter-spacing: .02em; white-space: pre; cursor: text; user-select: none; overflow-x: clip; }
+.field:focus-visible { outline: 3px solid var(--box); outline-offset: 3px; }
+.field span { position: relative; display: inline-block; min-width: .28em; }
+.field .chosen { background: #b9ddfa; }
+.field .caret::before { content: ""; position: absolute; left: -1px; top: .12em; bottom: .12em; width: 2px; background: #10161d; }
+.field .box { position: absolute; display: none; min-width: 0; border: 3px solid #0091e6; margin: -4px; padding: 4px; box-sizing: content-box; pointer-events: none; }
+.keys { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.keys button { font: inherit; font-size: .95rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-bottom-width: 3px; border-radius: 5px; padding: .35rem .8rem; min-height: 2.6rem; cursor: pointer; }
+.keys button:hover { border-color: var(--soft); }
+.keys button:active { transform: translateY(1px); }
+.recap { background: #0b0d10; color: #f3f6f9; border-radius: 4px; padding: .8rem 1rem; height: 10.4rem; overflow-y: auto; font-size: 1rem; line-height: 1.5; }
+.recap b { display: block; font-weight: 400; color: #93a1af; font-size: .88rem; margin-bottom: .35rem; }
+.recap p { margin: 0; }
+.recap .silent { color: #93a1af; }

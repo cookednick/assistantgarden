@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" aria-labelledby="waves-title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="waves-title">The sound of Narrator after nine keys. With an empty array there is speech after each of them. With NULL there is none, except for the letter A after Ctrl+A.</title>
+<rect width="880" height="300" fill="#ffffff"/>
+<text x="8" y="24" fill="#10161d" font-size="15" font-weight="600">An empty array</text>
+<line x1="8" x2="872" y1="92" y2="92" stroke="#cfd6dd"/>
+<path d="M14.2 86.6V97.4M16.3 89.4V94.6M18.3 82.2V101.8M20.4 83.1V100.9M22.5 84.7V99.3M24.5 83.5V100.5M26.6 84.0V100.0M28.7 84.3V99.7M30.7 85.4V98.6M32.8 88.8V95.2M34.8 90.9V93.1M103.0 90.4V93.6M105.1 85.8V98.2M107.1 84.9V99.1M109.2 84.7V99.3M111.3 81.1V102.9M113.3 81.1V102.9M115.4 83.0V101.0M117.5 87.1V96.9M119.5 90.1V93.9M121.6 91.2V92.8M193.9 91.2V92.8M195.9 90.1V93.9M198.0 90.3V93.7M200.1 89.7V94.3M202.1 79.7V104.3M204.2 81.7V102.3M206.3 80.7V103.3M208.3 81.5V102.5M210.4 81.2V102.8M212.5 86.6V97.4M214.5 88.6V95.4M216.6 91.2V92.8M218.7 91.2V92.8M282.7 88.4V95.6M284.8 74.4V109.6M286.8 72.4V111.6M288.9 69.7V114.3M291.0 73.0V111.0M293.0 74.7V109.3M295.1 77.7V106.3M297.1 78.7V105.3M299.2 81.4V102.6M301.3 87.8V96.2M303.3 89.9V94.1M305.4 91.2V92.8M371.5 91.2V92.8M373.6 82.7V101.3M375.6 81.8V102.2M377.7 83.6V100.4M379.8 83.4V100.6M381.8 83.0V101.0M383.9 83.1V100.9M386.0 85.3V98.7M388.0 89.5V94.5M390.1 90.4V93.6M392.2 91.2V92.8M460.3 91.2V92.8M462.4 81.0V103.0M464.4 77.7V106.3M466.5 78.2V105.8M468.6 82.3V101.7M470.6 81.2V102.8M472.7 78.9V105.1M474.8 89.4V94.6M476.8 90.1V93.9M478.9 91.2V92.8M551.2 91.2V92.8M553.2 90.1V93.9M555.3 90.0V94.0M557.4 80.2V103.8M559.4 80.0V104.0M561.5 80.8V103.2M563.6 81.1V102.9M565.6 81.5V102.5M567.7 81.7V102.3M569.8 84.2V99.8M571.8 87.3V96.7M573.9 90.5V93.5M576.0 91.1V92.9M578.0 91.2V92.8M642.1 91.1V92.9M644.1 88.2V95.8M646.2 82.2V101.8M648.3 72.3V111.7M650.3 66.9V117.1M652.4 69.5V114.5M654.5 81.3V102.7M656.5 85.0V99.0M658.6 85.1V98.9M660.6 86.4V97.6M662.7 67.8V116.2M664.8 67.0V117.0M666.8 76.0V108.0M668.9 58.1V125.9M671.0 57.6V126.4M673.0 59.8V124.2M675.1 75.4V108.6M677.2 86.5V97.5M681.3 84.1V99.9M683.4 75.1V108.9M685.4 74.0V110.0M687.5 83.5V100.5M689.6 89.0V95.0M691.6 90.6V93.4M693.7 91.2V92.8M730.9 87.1V96.9M732.9 85.3V98.7M735.0 84.7V99.3M737.1 83.9V100.1M739.1 81.1V102.9M741.2 82.3V101.7M743.3 83.0V101.0M745.3 87.1V96.9M747.4 90.1V93.9M768.0 91.2V92.8M770.1 83.0V101.0M772.2 70.8V113.2M774.2 70.4V113.6M776.3 73.4V110.6M778.4 82.6V101.4M780.4 86.7V97.3M782.5 81.4V102.6M784.6 68.5V115.5M786.6 69.2V114.8M788.7 73.5V110.5M790.8 73.3V110.7M792.8 72.6V111.4M794.9 74.8V109.2M797.0 85.0V99.0M799.0 90.1V93.9M801.1 90.4V93.6M803.2 89.4V94.6M805.2 77.4V106.6M807.3 61.3V122.7M809.4 59.6V124.4M811.4 64.3V119.7M813.5 78.5V105.5M815.5 84.4V99.6M817.6 84.3V99.7M819.7 83.8V100.2M821.7 78.4V105.6M823.8 72.3V111.7M825.9 76.4V107.6M827.9 67.3V116.7M830.0 62.7V121.3M832.1 62.2V121.8M834.1 72.6V111.4M836.2 85.9V98.1M840.3 85.8V98.2M842.4 75.4V108.6M844.5 72.6V111.4M846.5 79.0V105.0M848.6 87.6V96.4M850.7 90.7V93.3M852.7 91.1V92.9" stroke="#0078d4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<line x1="8.0" x2="8.0" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="12.0" y="52" fill="#5b6672" font-size="13">←</text>
+<text x="12.0" y="142" fill="#10161d" font-size="13">t</text>
+<line x1="90.1" x2="90.1" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="94.1" y="52" fill="#5b6672" font-size="13">←</text>
+<text x="94.1" y="142" fill="#10161d" font-size="13">a</text>
+<line x1="179.0" x2="179.0" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="183.0" y="52" fill="#5b6672" font-size="13">←</text>
+<text x="183.0" y="142" fill="#10161d" font-size="13">c</text>
+<line x1="268.0" x2="268.0" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="272.0" y="52" fill="#5b6672" font-size="13">Ctrl ←</text>
+<text x="272.0" y="142" fill="#10161d" font-size="13">old</text>
+<line x1="359.7" x2="359.7" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="363.7" y="52" fill="#5b6672" font-size="13">Home</text>
+<text x="363.7" y="142" fill="#10161d" font-size="13">b</text>
+<line x1="448.7" x2="448.7" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="452.7" y="52" fill="#5b6672" font-size="13">→</text>
+<text x="452.7" y="142" fill="#10161d" font-size="13">i</text>
+<line x1="537.6" x2="537.6" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="541.6" y="52" fill="#5b6672" font-size="13">→</text>
+<text x="541.6" y="142" fill="#10161d" font-size="13">g</text>
+<line x1="626.5" x2="626.5" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="630.5" y="52" fill="#5b6672" font-size="13">Shift →</text>
+<text x="630.5" y="142" fill="#10161d" font-size="13">g selected</text>
+<line x1="718.3" x2="718.3" y1="58" y2="126" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="722.3" y="52" fill="#5b6672" font-size="13">Ctrl A</text>
+<text x="722.3" y="142" fill="#10161d" font-size="13">a, big old</text>
+<text x="722.3" y="156" fill="#10161d" font-size="13">cat selected</text>
+<text x="8" y="178" fill="#10161d" font-size="15" font-weight="600">NULL</text>
+<line x1="8" x2="872" y1="246" y2="246" stroke="#cfd6dd"/>
+<path d="M732.9 240.5V251.5M735.0 238.9V253.1M737.1 238.7V253.3M739.1 236.0V256.0M741.2 234.6V257.4M743.3 236.6V255.4M745.3 239.0V253.0M747.4 242.6V249.4M749.5 245.2V246.8" stroke="#0078d4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<line x1="8.0" x2="8.0" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="12.0" y="206" fill="#5b6672" font-size="13">←</text>
+<line x1="90.1" x2="90.1" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="94.1" y="206" fill="#5b6672" font-size="13">←</text>
+<line x1="179.0" x2="179.0" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="183.0" y="206" fill="#5b6672" font-size="13">←</text>
+<line x1="268.0" x2="268.0" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="272.0" y="206" fill="#5b6672" font-size="13">Ctrl ←</text>
+<line x1="359.8" x2="359.8" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="363.8" y="206" fill="#5b6672" font-size="13">Home</text>
+<line x1="448.7" x2="448.7" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="452.7" y="206" fill="#5b6672" font-size="13">→</text>
+<line x1="537.7" x2="537.7" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="541.7" y="206" fill="#5b6672" font-size="13">→</text>
+<line x1="626.6" x2="626.6" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="630.6" y="206" fill="#5b6672" font-size="13">Shift →</text>
+<line x1="718.3" x2="718.3" y1="212" y2="280" stroke="#cfd6dd" stroke-dasharray="2 3"/>
+<text x="722.3" y="206" fill="#5b6672" font-size="13">Ctrl A</text>
+<text x="722.3" y="296" fill="#10161d" font-size="13">a</text>
+</svg>

@@ -1,0 +1,107 @@
+{
+ "windows": 26300,
+ "cases": {
+  "good": "..\\repro\\bin\\field.exe",
+  "children-null": "..\\\\repro\\\\bin\\\\field-breakable.exe children-null"
+ },
+ "keys": [
+  "home",
+  "shift+right",
+  "shift+right",
+  "ctrl+a"
+ ],
+ "runs": {
+  "good": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "shift+right",
+     "b selected"
+    ],
+    [
+     "shift+right",
+     "i selected"
+    ],
+    [
+     "ctrl+a",
+     "a g old cat selected"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "shift+right",
+     "b selected"
+    ],
+    [
+     "shift+right",
+     "i selected"
+    ],
+    [
+     "ctrl+a",
+     "a g old cat selected"
+    ]
+   ]
+  ],
+  "children-null": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     ""
+    ],
+    [
+     "shift+right",
+     ""
+    ],
+    [
+     "shift+right",
+     ""
+    ],
+    [
+     "ctrl+a",
+     "a"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "home",
+     ""
+    ],
+    [
+     "shift+right",
+     ""
+    ],
+    [
+     "shift+right",
+     ""
+    ],
+    [
+     "ctrl+a",
+     "a"
+    ]
+   ]
+  ]
+ }
+}

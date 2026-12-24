@@ -1,0 +1,105 @@
+{
+ "windows": 26300,
+ "cases": {
+  "good": "..\\repro\\bin\\field.exe"
+ },
+ "keys": [
+  "left",
+  "left",
+  "left",
+  "ctrl+left",
+  "home",
+  "right",
+  "right",
+  "shift+right",
+  "ctrl+a"
+ ],
+ "runs": {
+  "good": [
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "left",
+     "c"
+    ],
+    [
+     "ctrl+left",
+     "old"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "right",
+     "i"
+    ],
+    [
+     "right",
+     "g"
+    ],
+    [
+     "shift+right",
+     "g selected"
+    ],
+    [
+     "ctrl+a",
+     "a big old cat selected"
+    ]
+   ],
+   [
+    [
+     "(opened)",
+     "Field by hand window, Animal, edit, big old cat,"
+    ],
+    [
+     "left",
+     "t"
+    ],
+    [
+     "left",
+     "a"
+    ],
+    [
+     "left",
+     "c"
+    ],
+    [
+     "ctrl+left",
+     "old"
+    ],
+    [
+     "home",
+     "b"
+    ],
+    [
+     "right",
+     "i"
+    ],
+    [
+     "right",
+     "g"
+    ],
+    [
+     "shift+right",
+     "g selected"
+    ],
+    [
+     "ctrl+a",
+     "a big old cat selected"
+    ]
+   ]
+  ]
+ }
+}

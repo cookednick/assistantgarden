@@ -1,0 +1,142 @@
+{
+ "typing, good": [
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ],
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ],
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ]
+ ],
+ "typing, children-null": [
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ],
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ],
+  [
+   [
+    "(opened)",
+    "Field by hand window, Animal, edit, big old cat,"
+   ],
+   [
+    "x",
+    "x"
+   ],
+   [
+    "backspace",
+    "x"
+   ],
+   [
+    "backspace",
+    "t"
+   ]
+  ]
+ ],
+ "back in front, good": [
+  [
+   true,
+   "Field by hand window, Animal, edit, big old cat,"
+  ],
+  [
+   true,
+   "Field by hand window, Animal, edit, big old cat,"
+  ],
+  [
+   true,
+   "Field by hand window, Animal, edit, big old cat,"
+  ]
+ ],
+ "back in front, no-focus-event": [
+  [
+   true,
+   ""
+  ],
+  [
+   true,
+   ""
+  ],
+  [
+   true,
+   ""
+  ]
+ ]
+}
