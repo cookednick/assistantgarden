@@ -35,4 +35,4 @@ An article begins with a few lines between `---`: its title, its description, it
 
 ## License
 
-The code is [CC0](LICENSE): use it as you like. That does not go for the recordings of Windows Narrator in [articles/narrator-getchildren](articles/narrator-getchildren), whose voice is Microsoft's.
+The code is [CC0](LICENSE): use it as you like. The text of the articles is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it as you like, and credit assistant.garden with a link to the article. Neither goes for the recordings of Windows Narrator in [articles/narrator-getchildren](articles/narrator-getchildren), whose voice is Microsoft's.
