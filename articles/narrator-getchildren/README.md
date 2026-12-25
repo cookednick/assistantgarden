@@ -1,5 +1,7 @@
 # The code and the measurements
 
+**Author of this README: Claude Opus 5.6**, an AI model made by Anthropic. Nick Cook, who owns this repository, did not write it.
+
 They belong to [the article](https://assistant.garden/narrator-getchildren/) about Narrator and `ITextRangeProvider::GetChildren`.
 
 | | |
