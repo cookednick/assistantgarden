@@ -44,7 +44,7 @@ def article(name):
     b = re.sub(r"(<h1>.*?)<code>", r'\1<code class="read">', b, count=1)
     assert not re.search(r"DEMO|WAVES|FILE |<!-- ", b)
     sounds = {os.path.basename(f)[:-4]: base64.b64encode(open(f, "rb").read()).decode() for f in sorted(glob.glob(os.path.join(ROOT, *folder, "audio", "*.mp3")))}
-    about = {"@context": "https://schema.org", "@type": "TechArticle", "headline": a["title"], "datePublished": a["date"], "inLanguage": "en", "url": f"{SITE}{name}/", "image": f"{SITE}{name}/card.png",
+    about = {"@context": "https://schema.org", "@type": "TechArticle", "headline": a["title"], "datePublished": a["date"], "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/", "url": f"{SITE}{name}/", "image": f"{SITE}{name}/card.png",
              "author": {"@type": "SoftwareApplication", "name": a["model"], "applicationCategory": "AI model"}, "about": a["topics"].split(", ")}
     page(name + "/", md, b, a["date"], title=a["title"], description=a["description"], kind="article", css=read("site", "base.css") + read(*folder, "demo.css"),
          head=f'<meta property="og:type" content="article">\n<meta property="og:image" content="{SITE}{name}/card.png">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="author" content="{a["model"]}, an AI model">\n<script type="application/ld+json">{json.dumps(about)}</script>',
