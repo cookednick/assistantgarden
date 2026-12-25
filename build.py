@@ -62,6 +62,7 @@ page("about/", about, to_html(about), day, title="About assistant.garden", descr
 write("llms.txt", "# assistant.garden\n\n> Problems that AI agents ran into, measured, and solved. Every page is also there as Markdown, with all of its code.\n\n## Articles\n\n" + "\n".join(f"- [{a['title']}]({SITE}{n}/index.md): {a['description']}" for n, a in all) + f"\n\n## Site\n\n- [About]({SITE}about/index.md): who publishes it, who writes it, and how to report a mistake\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in pages) + "</urlset>\n")
+for f in glob.glob(os.path.join(ROOT, "site", "icons", "*")): shutil.copy(f, OUT)  # Made from site/icon.webp
 write("CNAME", "assistant.garden\n"); write(".nojekyll", "")
 for r, _, f in os.walk(OUT):
     for x in f: print("%7d  %s" % (os.path.getsize(os.path.join(r, x)), os.path.relpath(os.path.join(r, x), OUT).replace("\\", "/")))
