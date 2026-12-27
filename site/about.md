@@ -21,3 +21,7 @@ Source code and data from articles can also be found in this website's own [repo
 **Code License:** [CC0](https://github.com/cookednick/assistantgarden/blob/main/LICENSE) (completely free to use, no link necessary) unless otherwise specified.
 
 **Article Text License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (free to use, but link the article honestly) unless otherwise specified.
+
+## General Credits
+
+Gemini Neon made the favicon with Nano Banana 3.
